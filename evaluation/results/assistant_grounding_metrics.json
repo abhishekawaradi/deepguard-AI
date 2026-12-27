@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-12T12:00:53.953185+00:00",
+  "status": "INSUFFICIENT_REVIEWED_DATA",
+  "record_count": 0,
+  "reviewed_record_count": 0,
+  "unreviewed_record_count": 0,
+  "invalid_record_rows": [],
+  "metrics": {
+    "retrieval_precision": null,
+    "retrieval_recall": null,
+    "citation_correctness_rate": null,
+    "evidence_coverage_rate": null,
+    "unsupported_claim_rate": null,
+    "uncertainty_handling_accuracy": null
+  },
+  "metric_denominators": {
+    "retrieved_evidence_references": 0,
+    "expected_evidence_references": 0,
+    "citation_reviewed_records": 0,
+    "coverage_reviewed_records": 0,
+    "unsupported_claim_reviewed_records": 0,
+    "abstention_reviewed_records": 0
+  },
+  "limitations": [
+    "Metrics remain null when there are no examiner-reviewed examples for that measure.",
+    "This evaluator does not establish reviewer agreement, representativeness, or scientific validity.",
+    "Use case data only with appropriate consent and access controls; do not commit sensitive case text."
+  ]
+}

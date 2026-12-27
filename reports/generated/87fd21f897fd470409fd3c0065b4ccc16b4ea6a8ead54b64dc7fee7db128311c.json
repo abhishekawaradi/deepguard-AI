@@ -1,0 +1,273 @@
+{
+    "project": "DeepGuard AI",
+    "analysis_version": "9.0",
+    "filename": "IMG-20241129-WA0009.jpg",
+    "media_type": "image/jpeg",
+    "file_size": 1865207,
+    "sha256": "87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c",
+    "metadata": {
+        "width": 4000,
+        "height": 3000,
+        "format": "JPEG",
+        "mode": "RGB"
+    },
+    "forensics": {
+        "exif": {
+            "present": false,
+            "camera_make": null,
+            "camera_model": null,
+            "software": null,
+            "date_time": null,
+            "gps_present": false,
+            "raw_tags": {}
+        },
+        "image_statistics": {
+            "mean_intensity": 122.1674,
+            "intensity_std": 74.2226,
+            "laplacian_variance": 899.15,
+            "width": 4000,
+            "height": 3000,
+            "channels": 3
+        },
+        "ela": {
+            "available": true,
+            "jpeg_quality": 90,
+            "scale": 20,
+            "mean_error": 11.7617,
+            "std_error": 17.6586,
+            "max_error": 255,
+            "interpretation": "ELA differences detected. This is an investigative signal and does not by itself prove image manipulation."
+        },
+        "compression": {
+            "format": "JPEG",
+            "file_size_bytes": 1865207,
+            "jpeg": true,
+            "compression_signal": "JPEG compression detected. Further quantization analysis recommended."
+        }
+    },
+    "face_forensics": {
+        "face_detection": {
+            "face_count": 0,
+            "faces": [],
+            "image_width": 4000,
+            "image_height": 3000,
+            "model_status": "READY",
+            "interpretation": "Face detection is a forensic evidence signal. It does not by itself establish whether a face is real, synthetic, or manipulated."
+        },
+        "landmarks": {
+            "landmark_face_count": 0,
+            "faces": [],
+            "image_width": 4000,
+            "image_height": 3000,
+            "model_status": "READY",
+            "interpretation": "No faces were detected for landmark analysis."
+        },
+        "facial_geometry": {
+            "status": "NO_FACE",
+            "face_count": 0,
+            "faces": [],
+            "interpretation": "No facial landmarks were available for geometric analysis."
+        },
+        "facial_symmetry": {
+            "status": "NO_FACE",
+            "face_count": 0,
+            "faces": [],
+            "interpretation": "No facial landmarks were available for symmetry analysis."
+        },
+        "facial_displacement": {
+            "status": "NO_FACE",
+            "face_count": 0,
+            "faces": [],
+            "interpretation": "No facial landmarks were available for displacement analysis."
+        },
+        "facial_texture": {
+            "status": "NO_FACE",
+            "face_count": 0,
+            "faces": [],
+            "interpretation": "No detected face regions were available for facial texture analysis."
+        },
+        "facial_artifacts": {
+            "status": "NO_FACE",
+            "face_count": 0,
+            "faces": [],
+            "interpretation": "No detected faces were available for facial artifact analysis."
+        }
+    },
+    "deepfake_classification": {
+        "status": "READY",
+        "prediction": "real",
+        "fake_probability": 0.288319,
+        "real_probability": 0.711681,
+        "model_status": "READY",
+        "model_path": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\ai_engine\\models\\deepfake_resnet18_best.pth",
+        "device": "cpu",
+        "interpretation": "Model-based classification result. This probability is specific to the trained prototype model and should not be interpreted as a forensic certainty."
+    },
+    "explainable_ai": {
+        "method": "Grad-CAM",
+        "results": {
+            "status": "READY",
+            "prediction": "real",
+            "prediction_probability": 0.711681,
+            "target_class_index": 1,
+            "heatmap": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/gradcam_heatmap.jpg",
+            "model_status": "READY",
+            "device": "cpu",
+            "explanation": "Grad-CAM highlights image regions that contributed to the selected ResNet-18 classification."
+        }
+    },
+    "evidence_fusion": {
+        "status": "MULTIMODAL_EVIDENCE_AVAILABLE",
+        "fusion_method": "Transparent multimodal evidence aggregation",
+        "calibrated_probability": null,
+        "overall_risk_score": null,
+        "overall_risk_level": "NOT_CALIBRATED",
+        "ai_interpretation": "The trained prototype classifier selected the real class for this image.",
+        "module_count": 8,
+        "evidence_items": [
+            {
+                "category": "AI_CLASSIFICATION",
+                "signal": "ResNet-18 deepfake classification",
+                "observation": "real",
+                "fake_probability": 0.288319,
+                "real_probability": 0.711681,
+                "interpretation": "Model-based classification output. This is not calibrated forensic certainty."
+            },
+            {
+                "category": "IMAGE_FORENSICS",
+                "signal": "Digital image forensic analysis",
+                "observation": "COMPLETED",
+                "details": {
+                    "metadata": null,
+                    "statistics": null,
+                    "ela": {
+                        "available": true,
+                        "jpeg_quality": 90,
+                        "scale": 20,
+                        "mean_error": 11.7617,
+                        "std_error": 17.6586,
+                        "max_error": 255,
+                        "interpretation": "ELA differences detected. This is an investigative signal and does not by itself prove image manipulation."
+                    },
+                    "compression": {
+                        "format": "JPEG",
+                        "file_size_bytes": 1865207,
+                        "jpeg": true,
+                        "compression_signal": "JPEG compression detected. Further quantization analysis recommended."
+                    }
+                },
+                "interpretation": "Image-level forensic measurements are reported as observations and are not individually treated as proof of manipulation."
+            },
+            {
+                "category": "FACE_FORENSICS",
+                "signal": "Face detection",
+                "observation": "0 face(s) detected",
+                "interpretation": "Face detection provides structural context for downstream facial analysis."
+            },
+            {
+                "category": "FACIAL_GEOMETRY",
+                "signal": "Facial geometry analysis",
+                "observation": "COMPLETED",
+                "details": {
+                    "status": "NO_FACE",
+                    "face_count": 0,
+                    "faces": [],
+                    "interpretation": "No facial landmarks were available for geometric analysis."
+                },
+                "interpretation": "Geometric measurements describe facial structure and should be interpreted together with other evidence."
+            },
+            {
+                "category": "FACIAL_SYMMETRY",
+                "signal": "Facial symmetry analysis",
+                "observation": "COMPLETED",
+                "details": {
+                    "status": "NO_FACE",
+                    "face_count": 0,
+                    "faces": [],
+                    "interpretation": "No facial landmarks were available for symmetry analysis."
+                },
+                "interpretation": "Symmetry measurements are heuristic indicators and are not direct proof of synthetic generation."
+            },
+            {
+                "category": "LANDMARK_DISPLACEMENT",
+                "signal": "Facial landmark displacement",
+                "observation": "COMPLETED",
+                "details": {
+                    "status": "NO_FACE",
+                    "face_count": 0,
+                    "faces": [],
+                    "interpretation": "No facial landmarks were available for displacement analysis."
+                },
+                "interpretation": "Landmark displacement provides additional facial consistency measurements."
+            },
+            {
+                "category": "FACIAL_TEXTURE",
+                "signal": "Facial texture analysis",
+                "observation": "COMPLETED",
+                "details": {
+                    "status": "NO_FACE",
+                    "face_count": 0,
+                    "faces": [],
+                    "interpretation": "No detected face regions were available for facial texture analysis."
+                },
+                "interpretation": "Texture measurements examine local image characteristics around detected faces."
+            },
+            {
+                "category": "FACIAL_ARTIFACTS",
+                "signal": "Facial artifact analysis",
+                "observation": "COMPLETED",
+                "details": {
+                    "status": "NO_FACE",
+                    "face_count": 0,
+                    "faces": [],
+                    "interpretation": "No detected faces were available for facial artifact analysis."
+                },
+                "interpretation": "Eye, mouth, hair, ear and related artifact measurements are heuristic forensic observations."
+            }
+        ],
+        "limitations": [
+            "The current system does not contain a calibrated multimodal probability model.",
+            "The ResNet-18 probability is specific to the trained prototype model.",
+            "Heuristic forensic measurements are observations rather than independent proof of manipulation.",
+            "Results may vary with image quality, compression, resolution and dataset characteristics.",
+            "Human or expert review may be required for high-stakes forensic conclusions."
+        ]
+    },
+    "visual_artifacts": {
+        "ela_heatmap": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/ela_heatmap.jpg",
+        "noise_map": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/noise_map.jpg",
+        "edge_map": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/edge_map.jpg",
+        "face_detection": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/face_detection.jpg",
+        "face_landmarks": "storage/forensics/87fd21f897fd470409fd3c0065b4ccc16b4ea6a8ead54b64dc7fee7db128311c/face_landmarks.jpg"
+    },
+    "risk": {
+        "score": null,
+        "level": "PENDING",
+        "confidence": 0.288319,
+        "note": "The current risk score is not calculated from a calibrated multimodal fusion model. The deepfake classifier probability is an AI model output and should not be interpreted as forensic certainty."
+    },
+    "evidence": [
+        "File successfully uploaded.",
+        "SHA-256 fingerprint generated.",
+        "Basic image metadata extracted.",
+        "EXIF metadata analysis completed.",
+        "Image statistics calculated.",
+        "ELA analysis completed.",
+        "Compression analysis completed.",
+        "ELA heatmap generated.",
+        "Noise map generated.",
+        "Edge map generated.",
+        "Face detection completed.",
+        "Face detection visualization generated.",
+        "Facial landmark analysis completed.",
+        "Facial landmark visualization generated.",
+        "Facial geometry analysis completed.",
+        "Facial symmetry and landmark anomaly analysis completed.",
+        "Facial landmark displacement analysis completed.",
+        "Facial texture and skin artifact analysis completed.",
+        "Facial eye, mouth, teeth, hair, and ear artifact analysis completed.",
+        "Trained ResNet-18 deepfake classification completed.",
+        "Grad-CAM explainable AI visualization generated.",
+        "Multimodal evidence aggregation completed."
+    ]
+}

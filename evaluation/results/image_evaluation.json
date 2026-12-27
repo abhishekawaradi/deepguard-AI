@@ -1,0 +1,357 @@
+{
+  "model": "DeepGuard ResNet18 Image Deepfake Classifier",
+  "dataset": "DeepGuard AI image test set",
+  "sample_count": 30,
+  "class_mapping": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "metrics": {
+    "accuracy": 0.566667,
+    "precision_fake": 0.6,
+    "recall_fake": 0.4,
+    "f1_fake": 0.48,
+    "confusion_matrix": [
+      [
+        11,
+        4
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    },
+    "sample_count": 30,
+    "roc_auc": 0.453333
+  },
+  "confusion_matrix": {
+    "matrix": [
+      [
+        11,
+        4
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "labels": [
+      "REAL",
+      "FAKE"
+    ],
+    "true_negative": 11,
+    "false_positive": 4,
+    "false_negative": 9,
+    "true_positive": 6,
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    }
+  },
+  "evaluation_type": "prototype_binary_classification",
+  "calibrated": false,
+  "limitations": [
+    "Evaluation results describe the supplied prototype test set.",
+    "Classifier probabilities are not calibrated forensic certainty.",
+    "Performance may change on unseen datasets, attacks, speakers, codecs and recording conditions."
+  ],
+  "roc": {
+    "roc_auc": 0.453333,
+    "false_positive_rate": [
+      0.0,
+      0.066667,
+      0.066667,
+      0.2,
+      0.2,
+      0.266667,
+      0.266667,
+      0.533333,
+      0.533333,
+      0.6,
+      0.6,
+      0.733333,
+      0.733333,
+      0.866667,
+      0.866667,
+      0.933333,
+      0.933333,
+      1.0
+    ],
+    "true_positive_rate": [
+      0.0,
+      0.0,
+      0.2,
+      0.2,
+      0.266667,
+      0.266667,
+      0.4,
+      0.4,
+      0.466667,
+      0.466667,
+      0.533333,
+      0.533333,
+      0.6,
+      0.6,
+      0.8,
+      0.8,
+      1.0,
+      1.0
+    ],
+    "thresholds": [
+      null,
+      0.625769,
+      0.567283,
+      0.556146,
+      0.553739,
+      0.541822,
+      0.504589,
+      0.487744,
+      0.481826,
+      0.47885,
+      0.477318,
+      0.469242,
+      0.467723,
+      0.464454,
+      0.451667,
+      0.443791,
+      0.436771,
+      0.429428
+    ],
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    }
+  },
+  "dataset_details": {
+    "test_directory": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\datasets\\test",
+    "fake_samples": 15,
+    "real_samples": 15,
+    "total_samples": 30
+  },
+  "model_details": {
+    "architecture": "ResNet18",
+    "checkpoint": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\ai_engine\\models\\deepfake_resnet18_best.pth",
+    "device": "cpu",
+    "image_size": 224,
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    }
+  },
+  "predictions": [
+    {
+      "filename": "fake_033_097_frame_000134.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.459593,
+      "real_probability": 0.540407
+    },
+    {
+      "filename": "fake_033_097_frame_000269.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.553739,
+      "real_probability": 0.446261
+    },
+    {
+      "filename": "fake_033_097_frame_000404.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.567283,
+      "real_probability": 0.432717
+    },
+    {
+      "filename": "fake_033_097_frame_000539.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.597175,
+      "real_probability": 0.402825
+    },
+    {
+      "filename": "fake_033_097_frame_000674.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.592465,
+      "real_probability": 0.407535
+    },
+    {
+      "filename": "fake_210_241_frame_000139.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.451667,
+      "real_probability": 0.548333
+    },
+    {
+      "filename": "fake_210_241_frame_000279.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.481826,
+      "real_probability": 0.518174
+    },
+    {
+      "filename": "fake_210_241_frame_000419.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.540433,
+      "real_probability": 0.459567
+    },
+    {
+      "filename": "fake_210_241_frame_000559.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.477318,
+      "real_probability": 0.522682
+    },
+    {
+      "filename": "fake_210_241_frame_000699.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.504589,
+      "real_probability": 0.495411
+    },
+    {
+      "filename": "fake_339_392_frame_000076.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.438843,
+      "real_probability": 0.561157
+    },
+    {
+      "filename": "fake_339_392_frame_000152.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.436771,
+      "real_probability": 0.563229
+    },
+    {
+      "filename": "fake_339_392_frame_000228.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.467723,
+      "real_probability": 0.532277
+    },
+    {
+      "filename": "fake_339_392_frame_000304.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.453156,
+      "real_probability": 0.546845
+    },
+    {
+      "filename": "fake_339_392_frame_000380.jpg",
+      "true_label": "FAKE",
+      "predicted_label": "REAL",
+      "fake_probability": 0.437107,
+      "real_probability": 0.562893
+    },
+    {
+      "filename": "real_033_frame_000134.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.487744,
+      "real_probability": 0.512256
+    },
+    {
+      "filename": "real_033_frame_000269.jpg",
+      "true_label": "REAL",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.541822,
+      "real_probability": 0.458178
+    },
+    {
+      "filename": "real_033_frame_000404.jpg",
+      "true_label": "REAL",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.625769,
+      "real_probability": 0.374231
+    },
+    {
+      "filename": "real_033_frame_000539.jpg",
+      "true_label": "REAL",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.556146,
+      "real_probability": 0.443854
+    },
+    {
+      "filename": "real_033_frame_000674.jpg",
+      "true_label": "REAL",
+      "predicted_label": "FAKE",
+      "fake_probability": 0.565103,
+      "real_probability": 0.434897
+    },
+    {
+      "filename": "real_210_frame_000139.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.469242,
+      "real_probability": 0.530758
+    },
+    {
+      "filename": "real_210_frame_000279.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.494349,
+      "real_probability": 0.505651
+    },
+    {
+      "filename": "real_210_frame_000419.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.491654,
+      "real_probability": 0.508346
+    },
+    {
+      "filename": "real_210_frame_000559.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.474535,
+      "real_probability": 0.525465
+    },
+    {
+      "filename": "real_210_frame_000699.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.499111,
+      "real_probability": 0.500889
+    },
+    {
+      "filename": "real_339_frame_000076.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.47885,
+      "real_probability": 0.52115
+    },
+    {
+      "filename": "real_339_frame_000152.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.466847,
+      "real_probability": 0.533153
+    },
+    {
+      "filename": "real_339_frame_000228.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.464454,
+      "real_probability": 0.535546
+    },
+    {
+      "filename": "real_339_frame_000304.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.429428,
+      "real_probability": 0.570572
+    },
+    {
+      "filename": "real_339_frame_000380.jpg",
+      "true_label": "REAL",
+      "predicted_label": "REAL",
+      "fake_probability": 0.443791,
+      "real_probability": 0.556209
+    }
+  ]
+}

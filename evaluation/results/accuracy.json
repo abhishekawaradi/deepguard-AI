@@ -1,0 +1,8 @@
+{
+  "model": "DeepGuard ResNet18 Image Deepfake Classifier",
+  "dataset": "DeepGuard AI image test set",
+  "accuracy": 0.566667,
+  "sample_count": 30,
+  "fake_samples": 15,
+  "real_samples": 15
+}

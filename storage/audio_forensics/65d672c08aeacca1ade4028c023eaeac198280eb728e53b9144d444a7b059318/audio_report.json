@@ -1,0 +1,90 @@
+{
+  "report_version": "1.0",
+  "analysis_type": "AUDIO",
+  "original_filename": "fake_0001.wav",
+  "sha256": "65d672c08aeacca1ade4028c023eaeac198280eb728e53b9144d444a7b059318",
+  "audio": {
+    "features": {
+      "status": "AVAILABLE",
+      "sample_rate": 16000,
+      "sample_count": 51200,
+      "duration_seconds": 3.2,
+      "channels": 1,
+      "rms_mean": 0.141048,
+      "rms_std": 0.087646,
+      "zero_crossing_rate_mean": 0.121321,
+      "spectral_centroid_mean": 1640.785,
+      "spectral_bandwidth_mean": 1648.323,
+      "spectral_rolloff_mean": 3216.739,
+      "mfcc_mean": [
+        -199.313522,
+        73.795776,
+        -20.631084,
+        21.234213,
+        3.582305,
+        -23.7805,
+        -21.868462,
+        -15.262335,
+        -20.152275,
+        -11.396463,
+        -7.348845,
+        -8.004129,
+        -3.194959
+      ],
+      "mfcc_std": [
+        120.357468,
+        39.545483,
+        31.950253,
+        23.4872,
+        16.278412,
+        22.356024,
+        17.399977,
+        14.514938,
+        12.890589,
+        10.785991,
+        10.788511,
+        9.517323,
+        6.419763
+      ]
+    },
+    "visualizations": {
+      "status": "READY",
+      "waveform": "/storage/audio_forensics/65d672c08aeacca1ade4028c023eaeac198280eb728e53b9144d444a7b059318/waveform.png",
+      "spectrogram": "/storage/audio_forensics/65d672c08aeacca1ade4028c023eaeac198280eb728e53b9144d444a7b059318/spectrogram.png",
+      "mfcc": "/storage/audio_forensics/65d672c08aeacca1ade4028c023eaeac198280eb728e53b9144d444a7b059318/mfcc.png"
+    }
+  },
+  "ai_classification": {
+    "status": "COMPLETED",
+    "prediction": "FAKE",
+    "class_id": 1,
+    "real_probability": 0.240667,
+    "fake_probability": 0.759333,
+    "confidence": 0.759333,
+    "model": "RandomForestClassifier",
+    "feature_type": "MFCC + spectral features",
+    "feature_dimension": 90,
+    "model_scope": "Prototype ASVspoof 2021 DF subset",
+    "calibrated": false,
+    "note": "Model probabilities are classifier outputs and are not calibrated forensic certainty."
+  },
+  "forensics": {
+    "status": "COMPLETED",
+    "waveform_analysis": "COMPLETED",
+    "spectral_analysis": "COMPLETED",
+    "mfcc_analysis": "COMPLETED",
+    "acoustic_feature_extraction": "COMPLETED"
+  },
+  "evidence": [
+    "Audio successfully uploaded.",
+    "SHA-256 fingerprint generated.",
+    "Audio acoustic features extracted.",
+    "Waveform analysis completed.",
+    "Spectral analysis completed.",
+    "MFCC analysis completed.",
+    "Audio forensic analysis completed.",
+    "Waveform visualization generated.",
+    "Spectrogram visualization generated.",
+    "MFCC visualization generated."
+  ]
+}

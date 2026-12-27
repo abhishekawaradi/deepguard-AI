@@ -1,0 +1,31 @@
+{
+  "model": "RandomForestClassifier",
+  "feature_type": "MFCC + spectral features",
+  "total_samples": 200,
+  "feature_dimension": 90,
+  "train_samples": 160,
+  "validation_samples": 20,
+  "test_samples": 20,
+  "validation_accuracy": 0.65,
+  "test_accuracy": 0.85,
+  "confusion_matrix": [
+    [
+      9,
+      1
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "classes": {
+    "0": "REAL",
+    "1": "FAKE"
+  },
+  "limitations": [
+    "Prototype trained on 200 selected ASVspoof 2021 DF samples.",
+    "Small dataset limits generalization.",
+    "Test results should not be interpreted as calibrated forensic certainty.",
+    "Performance may change substantially on unseen speakers, codecs, attacks and recording conditions."
+  ]
+}

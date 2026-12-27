@@ -1,0 +1,53 @@
+{
+  "model": "DeepGuard ResNet18 Image Deepfake Classifier",
+  "dataset": "DeepGuard AI image test set",
+  "sample_count": 30,
+  "metrics": {
+    "accuracy": 0.566667,
+    "precision_fake": 0.6,
+    "recall_fake": 0.4,
+    "f1_fake": 0.48,
+    "confusion_matrix": [
+      [
+        11,
+        4
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    },
+    "sample_count": 30,
+    "roc_auc": 0.453333
+  },
+  "confusion_matrix": {
+    "matrix": [
+      [
+        11,
+        4
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "labels": [
+      "REAL",
+      "FAKE"
+    ],
+    "true_negative": 11,
+    "false_positive": 4,
+    "false_negative": 9,
+    "true_positive": 6,
+    "class_mapping": {
+      "0": "REAL",
+      "1": "FAKE"
+    }
+  },
+  "roc_auc": 0.453333,
+  "calibrated": false
+}

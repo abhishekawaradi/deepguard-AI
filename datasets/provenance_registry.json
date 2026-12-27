@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "registry_generated_date": "2026-12-12",
+  "collection_dates": "NOT_RECORDED_IN_REPOSITORY",
+  "permission_status_for_bundled_files": "UNVERIFIED",
+  "redistribution_status": "NOT_CLEARED",
+  "entries": [
+    {
+      "dataset_id": "deepguard-image-prototype",
+      "modality": "image",
+      "local_paths": ["datasets/image/{real,fake}", "datasets/train/{real,fake}", "datasets/validation/{real,fake}", "datasets/test/{real,fake}"],
+      "local_path_count": 400,
+      "unique_exact_file_count_across_these_paths": 200,
+      "class_distribution_by_current_model_split": {"train": {"real": 70, "fake": 70}, "validation": {"real": 15, "fake": 15}, "test": {"real": 15, "fake": 15}},
+      "label_definition": "Folder names real/fake; label provenance and manipulation recipe are not documented in the local sample manifest.",
+      "candidate_source_family": "Filename style resembles FaceForensics-style frame IDs, but the local files are not proven to originate from FaceForensics++.",
+      "official_source_url": "https://github.com/ondyari/FaceForensics",
+      "official_terms_url": "https://kaldir.vc.in.tum.de/faceforensics/webpage/FaceForensics_TOS.pdf",
+      "official_terms_summary": "The official terms describe approved access for non-commercial research and educational purposes. Applicability to these local files is unverified.",
+      "license_or_consent_for_local_copy": "UNVERIFIED",
+      "source_lineage_status": "UNVERIFIED",
+      "collection_date": "NOT_RECORDED",
+      "limitations": ["200 byte-identical image groups occur between datasets/image and the current split directories.", "12 filename-derived source-video IDs cross train/validation/test.", "The current test is not source-disjoint.", "Labels/manipulation methods are not verified per sample."]
+    },
+    {
+      "dataset_id": "deepguard-audio-prototype",
+      "modality": "audio",
+      "local_paths": ["datasets/audio/{real,fake}", "datasets/audio/metadata.json"],
+      "sample_count": 200,
+      "class_distribution": {"real": 100, "fake": 100},
+      "metadata_source_counts": {"asvspoof": 97, "vcc2018": 46, "vcc2020": 57},
+      "metadata_class_by_source": {"asvspoof": {"real": 68, "fake": 29}, "vcc2018": {"real": 16, "fake": 30}, "vcc2020": {"real": 16, "fake": 41}},
+      "metadata_subset_counts": {"progress": 32, "eval": 153, "hidden": 15},
+      "speaker_group_count": 61,
+      "attack_id_count": 65,
+      "label_definition": "metadata.json maps class real/fake and numeric label 0/1; local annotation correctness has not been independently audited.",
+      "official_sources": [
+        {"source_id": "asvspoof", "candidate_official_source_url": "https://www.asvspoof.org/index2021.html", "official_terms_summary": "The official ASVspoof 2021 page states its databases are released under the Open Data Commons Attribution License.", "local_copy_rights_status": "UNVERIFIED"},
+        {"source_id": "vcc2018", "candidate_official_source_url": "https://vc-challenge.org/vcc2018/rules.html", "secondary_official_repository_url": "https://datashare.ed.ac.uk/items/0a0b02dd-4637-45e1-b4c5-15a25d37de45/full", "official_terms_summary": "Challenge access is registration/password controlled; the repository record reports CC BY 4.0. Local sample lineage, access approval, and whether all terms were followed are unverified.", "local_copy_rights_status": "UNVERIFIED"},
+        {"source_id": "vcc2020", "candidate_official_source_url": "https://vc-challenge.org/vcc2020/rules.html", "database_repository_url": "https://github.com/nii-yamagishilab/VCC2020-database", "official_terms_summary": "Challenge rules describe registration/password-controlled data access and usage constraints; no local rights evidence is recorded.", "local_copy_rights_status": "UNVERIFIED"}
+      ],
+      "license_or_consent_for_local_copy": "UNVERIFIED",
+      "source_lineage_status": "PARTIAL_METADATA_ONLY",
+      "collection_date": "NOT_RECORDED",
+      "limitations": ["Dataset family and speaker/source IDs are metadata claims, not independently matched source records.", "The saved model metrics claim a selected ASVspoof subset, while the checked-in metadata lists ASVspoof, VCC2018, and VCC2020; this mismatch blocks reproduction claims.", "The proposed speaker-disjoint candidate split still has 17 attack IDs represented in multiple splits.", "No sample-level permission, consent, or source URL is recorded."]
+    },
+    {
+      "dataset_id": "faceforensics-raw-local-candidate",
+      "modality": "video",
+      "local_paths": ["datasets/faceforensics_raw/original_sequences", "datasets/faceforensics_raw/manipulated_sequences"],
+      "sample_count": 40,
+      "class_distribution": {"original_sequences": 20, "manipulated_sequences": 20},
+      "label_definition": "Directory-name labels only; not independently verified.",
+      "candidate_source_family": "FaceForensics-style directory and filename structure; origin and access approval are not established from repository records.",
+      "official_source_url": "https://github.com/ondyari/FaceForensics",
+      "official_terms_url": "https://kaldir.vc.in.tum.de/faceforensics/webpage/FaceForensics_TOS.pdf",
+      "license_or_consent_for_local_copy": "UNVERIFIED",
+      "source_lineage_status": "UNVERIFIED",
+      "collection_date": "NOT_RECORDED",
+      "limitations": ["This set is not the evaluated image test set.", "The 40 MP4 files were not decoded by the read-only quality audit.", "No consent or redistribution record is present."]
+    },
+    {
+      "dataset_id": "url-scam-labeled-data",
+      "modality": "url",
+      "local_paths": ["datasets/scam"],
+      "sample_count": 0,
+      "class_distribution": {},
+      "official_source_url": "NOT_APPLICABLE",
+      "license_or_consent_for_local_copy": "NOT_APPLICABLE_NO_LOCAL_SAMPLES",
+      "limitations": ["No local labeled URL benchmark is available; URL module evaluation is pending."]
+    },
+    {
+      "dataset_id": "video-analysis-labeled-data",
+      "modality": "video",
+      "local_paths": ["datasets/video"],
+      "sample_count": 0,
+      "class_distribution": {},
+      "official_source_url": "NOT_APPLICABLE",
+      "license_or_consent_for_local_copy": "NOT_APPLICABLE_NO_LOCAL_SAMPLES",
+      "limitations": ["No files are present in the dedicated video real/fake folders."]
+    },
+    {
+      "dataset_id": "ocr-provenance-apk-labeled-benchmarks",
+      "modality": "text_ocr_provenance_apk",
+      "local_paths": [],
+      "sample_count": 0,
+      "class_distribution": {},
+      "official_source_url": "NOT_RECORDED",
+      "license_or_consent_for_local_copy": "NOT_APPLICABLE_NO_LOCAL_BENCHMARK",
+      "limitations": ["No separately labeled and rights-documented evaluation corpus is registered for these modules."]
+    }
+  ],
+  "inventory_summary": {
+    "supported_media_file_paths_audited": 640,
+    "image_paths_including_split_copies": 400,
+    "audio_files": 200,
+    "raw_video_files": 40,
+    "exact_duplicate_image_groups_across_pool_and_splits": 200,
+    "source_video_ids_shared_across_existing_image_splits": 12,
+    "rights_verified_entries": 0
+  },
+  "policy": "Do not train, redistribute, or claim local permission based only on an upstream dataset page. Record the actual download/access approval, version, source hashes, applicable license/terms, and reviewer decision before changing a dataset rights status to VERIFIED."
+}

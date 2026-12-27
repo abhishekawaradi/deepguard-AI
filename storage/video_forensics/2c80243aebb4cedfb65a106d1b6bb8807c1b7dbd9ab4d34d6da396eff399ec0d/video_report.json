@@ -1,0 +1,250 @@
+{
+  "report_version": "1.0",
+  "analysis_type": "VIDEO",
+  "original_filename": "test_video.mp4",
+  "sha256": "2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d",
+  "video": {
+    "status": "VIDEO_ANALYSIS_COMPLETED",
+    "metadata": {
+      "fps": 10.0,
+      "frame_count": 20,
+      "width": 640,
+      "height": 480,
+      "duration_seconds": 2.0
+    },
+    "sampled_frames": 20,
+    "frames": [
+      {
+        "frame_index": 1,
+        "frame_number": 0,
+        "timestamp_seconds": 0.0,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0001.jpg",
+        "prediction": "real",
+        "fake_probability": 0.497755,
+        "real_probability": 0.502245,
+        "status": "READY"
+      },
+      {
+        "frame_index": 2,
+        "frame_number": 1,
+        "timestamp_seconds": 0.1,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0002.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.516679,
+        "real_probability": 0.483321,
+        "status": "READY"
+      },
+      {
+        "frame_index": 3,
+        "frame_number": 2,
+        "timestamp_seconds": 0.2,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0003.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.531054,
+        "real_probability": 0.468946,
+        "status": "READY"
+      },
+      {
+        "frame_index": 4,
+        "frame_number": 3,
+        "timestamp_seconds": 0.3,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0004.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.535661,
+        "real_probability": 0.464339,
+        "status": "READY"
+      },
+      {
+        "frame_index": 5,
+        "frame_number": 4,
+        "timestamp_seconds": 0.4,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0005.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.548412,
+        "real_probability": 0.451588,
+        "status": "READY"
+      },
+      {
+        "frame_index": 6,
+        "frame_number": 5,
+        "timestamp_seconds": 0.5,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0006.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.546354,
+        "real_probability": 0.453646,
+        "status": "READY"
+      },
+      {
+        "frame_index": 7,
+        "frame_number": 6,
+        "timestamp_seconds": 0.6,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0007.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.538238,
+        "real_probability": 0.461762,
+        "status": "READY"
+      },
+      {
+        "frame_index": 8,
+        "frame_number": 7,
+        "timestamp_seconds": 0.7,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0008.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.533026,
+        "real_probability": 0.466974,
+        "status": "READY"
+      },
+      {
+        "frame_index": 9,
+        "frame_number": 8,
+        "timestamp_seconds": 0.8,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0009.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.538099,
+        "real_probability": 0.461901,
+        "status": "READY"
+      },
+      {
+        "frame_index": 10,
+        "frame_number": 9,
+        "timestamp_seconds": 0.9,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0010.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.551327,
+        "real_probability": 0.448673,
+        "status": "READY"
+      },
+      {
+        "frame_index": 11,
+        "frame_number": 10,
+        "timestamp_seconds": 1.0,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0011.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.56848,
+        "real_probability": 0.43152,
+        "status": "READY"
+      },
+      {
+        "frame_index": 12,
+        "frame_number": 11,
+        "timestamp_seconds": 1.1,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0012.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.565223,
+        "real_probability": 0.434777,
+        "status": "READY"
+      },
+      {
+        "frame_index": 13,
+        "frame_number": 12,
+        "timestamp_seconds": 1.2,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0013.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.593017,
+        "real_probability": 0.406983,
+        "status": "READY"
+      },
+      {
+        "frame_index": 14,
+        "frame_number": 13,
+        "timestamp_seconds": 1.3,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0014.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.613368,
+        "real_probability": 0.386632,
+        "status": "READY"
+      },
+      {
+        "frame_index": 15,
+        "frame_number": 14,
+        "timestamp_seconds": 1.4,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0015.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.613353,
+        "real_probability": 0.386647,
+        "status": "READY"
+      },
+      {
+        "frame_index": 16,
+        "frame_number": 15,
+        "timestamp_seconds": 1.5,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0016.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.598978,
+        "real_probability": 0.401022,
+        "status": "READY"
+      },
+      {
+        "frame_index": 17,
+        "frame_number": 16,
+        "timestamp_seconds": 1.6,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0017.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.574669,
+        "real_probability": 0.425331,
+        "status": "READY"
+      },
+      {
+        "frame_index": 18,
+        "frame_number": 17,
+        "timestamp_seconds": 1.7,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0018.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.557608,
+        "real_probability": 0.442392,
+        "status": "READY"
+      },
+      {
+        "frame_index": 19,
+        "frame_number": 18,
+        "timestamp_seconds": 1.8,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0019.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.538544,
+        "real_probability": 0.461456,
+        "status": "READY"
+      },
+      {
+        "frame_index": 20,
+        "frame_number": 19,
+        "timestamp_seconds": 1.9,
+        "image": "C:\\Users\\AKSHATA AWARADI\\OneDrive\\Documents\\DeepGuard_AI\\storage\\video_forensics\\2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d\\frames\\frame_0020.jpg",
+        "prediction": "fake",
+        "fake_probability": 0.525926,
+        "real_probability": 0.474074,
+        "status": "READY"
+      }
+    ],
+    "temporal_analysis": {
+      "status": "AVAILABLE",
+      "frame_count": 20,
+      "mean_fake_probability": 0.554289,
+      "median_fake_probability": 0.548412,
+      "minimum_fake_probability": 0.497755,
+      "maximum_fake_probability": 0.613368,
+      "standard_deviation": 0.030701,
+      "prediction_change_count": 0,
+      "mean_adjacent_probability_change": 0.01265
+    },
+    "gradcam": {
+      "status": "READY",
+      "prediction": "fake",
+      "prediction_probability": 0.613368,
+      "target_class_index": 0,
+      "heatmap": "video_forensics/2c80243aebb4cedfb65a106d1b6bb8807c1b7dbd9ab4d34d6da396eff399ec0d/gradcam_representative.jpg",
+      "model_status": "READY",
+      "device": "cpu",
+      "explanation": "Grad-CAM highlights image regions that contributed to the selected ResNet-18 classification."
+    }
+  },
+  "evidence": [
+    "Video successfully uploaded.",
+    "SHA-256 fingerprint generated.",
+    "Video metadata extracted.",
+    "Representative video frames extracted.",
+    "Frame-level deepfake classification completed.",
+    "Temporal prediction analysis completed.",
+    "Representative Grad-CAM analysis completed.",
+    "Video forensic analysis completed."
+  ]
+}

@@ -1,0 +1,1753 @@
+{
+  "dataset_id": "deepguard-source-disjoint-42",
+  "generated_at": "2026-12-12T15:01:08.547468+00:00",
+  "source_directory": "image",
+  "split_seed": 42,
+  "split_group_count": 10,
+  "split_group_ids": {
+    "train": [
+      "210",
+      "252",
+      "469",
+      "585",
+      "672",
+      "828",
+      "866"
+    ],
+    "validation": [
+      "339"
+    ],
+    "test": [
+      "033",
+      "183"
+    ]
+  },
+  "sample_counts": {
+    "train": {
+      "real": 70,
+      "fake": 70
+    },
+    "validation": {
+      "real": 10,
+      "fake": 10
+    },
+    "test": {
+      "real": 20,
+      "fake": 20
+    }
+  },
+  "source_split_validation": "PASS",
+  "license_status": "UNVERIFIED",
+  "source_provenance_status": "NEEDS_REVIEW",
+  "source_records": {
+    "image_source": {
+      "dataset_family": "NOT_CONFIRMED",
+      "source_url_or_citation": "NOT_RECORDED",
+      "license_or_terms": "NOT_RECORDED",
+      "license_status": "UNVERIFIED"
+    }
+  },
+  "warning": "This generated split does not establish data rights or model validity. Record source, license/consent, collection terms, and source manifest before training or claims.",
+  "samples": [
+    {
+      "path": "test/fake/fake_033_097_frame_000134.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "ba149e6b9b4cca058907ce8cebeac008335a0fdda987c75e4b46b5fc54ada9e6"
+    },
+    {
+      "path": "test/fake/fake_033_097_frame_000269.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "6654cdbab33289b9f581d67d90fb48659be45ca04bb4148ce81f91b7afe9296d"
+    },
+    {
+      "path": "test/fake/fake_033_097_frame_000404.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "a10d337e3e467c915d3702d0494ee099a9208f763f57d7ce7f25a9eec6b0ba6a"
+    },
+    {
+      "path": "test/fake/fake_033_097_frame_000539.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "cbfcd314a5386c792548578f6ad0c3a1f99e267e0790ffd3160024ff7287741c"
+    },
+    {
+      "path": "test/fake/fake_033_097_frame_000674.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "d8c628df8877bf2f33a527a66d2359b3d290eb5b4d8e9251d3386adf3f8b90e2"
+    },
+    {
+      "path": "test/fake/fake_097_033_frame_000079.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "7ddfda366245601db73be1caa46f4543138347ec882fc6250bd5e71df08c5f70"
+    },
+    {
+      "path": "test/fake/fake_097_033_frame_000159.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "e8a0409d1cc76652c2b3b91fd32fc366fc7f08022afdc48cede1ca73b9f96cba"
+    },
+    {
+      "path": "test/fake/fake_097_033_frame_000239.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "4099fb423ee0cba3034495d3f3c2ceb8e0e23317dc24671eb7aabd77fcab42d1"
+    },
+    {
+      "path": "test/fake/fake_097_033_frame_000318.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "8d905e73051e76ab975c226ecd90b3a5c4a2b5fd2bdb95bae4aa58648dc358d9"
+    },
+    {
+      "path": "test/fake/fake_097_033_frame_000398.jpg",
+      "label": "fake",
+      "source_ids": [
+        "033",
+        "097"
+      ],
+      "sha256": "d204060a78ec409b646e72f9241acc3ad04d0eeb667467b8fdfe1f04fe9033a8"
+    },
+    {
+      "path": "test/fake/fake_183_253_frame_000065.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "d99e5a550e46044fbd5892afe2207f8ae5e824ed2fb3d6c354e509da70816f8e"
+    },
+    {
+      "path": "test/fake/fake_183_253_frame_000130.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "bf23fb268eb765254868e73cf264d09b8e30d9bf75eba217b3025d864f393b9f"
+    },
+    {
+      "path": "test/fake/fake_183_253_frame_000195.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "b783163a7a0a294619badc3c18917fa15563d909fcdef66cb8c9361f1338f23e"
+    },
+    {
+      "path": "test/fake/fake_183_253_frame_000260.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "aeb06906f3b09fe2ea2c667e93eba9b49885538d2e230e011ebc11ee658c0a65"
+    },
+    {
+      "path": "test/fake/fake_183_253_frame_000325.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "0a4df5506c0756f23291c795d6fdeb7985f7f947badf7b94a129f2f230bc23e9"
+    },
+    {
+      "path": "test/fake/fake_253_183_frame_000083.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "17ee60653c91eacf5d3e50617f799f61ada9a419fe6bdba0f940808f0f9ac49b"
+    },
+    {
+      "path": "test/fake/fake_253_183_frame_000167.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "05d705dec7853ae447913ce9b64616c6d29c0b9e7825c8d83a91758a24c643fe"
+    },
+    {
+      "path": "test/fake/fake_253_183_frame_000250.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "3e134d689d96ea95982b891eb8d088cb10e4bd5df4cae228709aa339fe0a122a"
+    },
+    {
+      "path": "test/fake/fake_253_183_frame_000334.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "7db1a2aaaf76790cb6e54e9c81b12ae0e905c68674694aa84a8ffaa3b0832c7d"
+    },
+    {
+      "path": "test/fake/fake_253_183_frame_000417.jpg",
+      "label": "fake",
+      "source_ids": [
+        "183",
+        "253"
+      ],
+      "sha256": "9bc68382aed197242291c7889c886ffcafa39a04f07745b58674740cefcc0db5"
+    },
+    {
+      "path": "test/real/real_033_frame_000134.jpg",
+      "label": "real",
+      "source_ids": [
+        "033"
+      ],
+      "sha256": "535dfff137de92e3fae69690a8fb4e7d1b9f7f05b4af25b518b5d70fc205ca24"
+    },
+    {
+      "path": "test/real/real_033_frame_000269.jpg",
+      "label": "real",
+      "source_ids": [
+        "033"
+      ],
+      "sha256": "1137a9734ad259b3bfb481b29b5c7f93eb5d0a60ca9b5f50f72a01216bc93063"
+    },
+    {
+      "path": "test/real/real_033_frame_000404.jpg",
+      "label": "real",
+      "source_ids": [
+        "033"
+      ],
+      "sha256": "878e5d553f04add047a6f95d6e4c3f8fe2818e90f991e5bcb2fbadaa31046fc0"
+    },
+    {
+      "path": "test/real/real_033_frame_000539.jpg",
+      "label": "real",
+      "source_ids": [
+        "033"
+      ],
+      "sha256": "90802dd0d4a1d97d84847efc9622d4e5fc3f3c5778c2d2cad369b215a02bd72e"
+    },
+    {
+      "path": "test/real/real_033_frame_000674.jpg",
+      "label": "real",
+      "source_ids": [
+        "033"
+      ],
+      "sha256": "f15cc412aff952002f8869d3391cf48b9447783262cc43b2a05c92b4f06e3349"
+    },
+    {
+      "path": "test/real/real_097_frame_000079.jpg",
+      "label": "real",
+      "source_ids": [
+        "097"
+      ],
+      "sha256": "221ab649af7f16dc9ea7cf5e1d48776ff018f58820247d425f1e047b1bc87371"
+    },
+    {
+      "path": "test/real/real_097_frame_000159.jpg",
+      "label": "real",
+      "source_ids": [
+        "097"
+      ],
+      "sha256": "4237ef356d47facc72c0220c3c01c83e111ea0d0481a83a4164d7e7452d8b972"
+    },
+    {
+      "path": "test/real/real_097_frame_000239.jpg",
+      "label": "real",
+      "source_ids": [
+        "097"
+      ],
+      "sha256": "b18773e3f12c6bf27a35d381dfbb7315aea8c00a66445f677f13fa62f90c2100"
+    },
+    {
+      "path": "test/real/real_097_frame_000318.jpg",
+      "label": "real",
+      "source_ids": [
+        "097"
+      ],
+      "sha256": "cc20fcfd7b902909d82fd6d3249252de69e28568138b8623c9a0781d23ad10f0"
+    },
+    {
+      "path": "test/real/real_097_frame_000398.jpg",
+      "label": "real",
+      "source_ids": [
+        "097"
+      ],
+      "sha256": "63d0a19be8463a1e76f9f9143c1751c73c2931bdd4fac9af6992022e0fc888c1"
+    },
+    {
+      "path": "test/real/real_183_frame_000065.jpg",
+      "label": "real",
+      "source_ids": [
+        "183"
+      ],
+      "sha256": "31ca61de907131143b5dae26aeb014880605c9772848851b7f8d269d00f2a5f6"
+    },
+    {
+      "path": "test/real/real_183_frame_000130.jpg",
+      "label": "real",
+      "source_ids": [
+        "183"
+      ],
+      "sha256": "8a226ef33019c4cf124078e36cc48f6cfee4bb366c6d4cfb0e2b1f1ce45329ca"
+    },
+    {
+      "path": "test/real/real_183_frame_000195.jpg",
+      "label": "real",
+      "source_ids": [
+        "183"
+      ],
+      "sha256": "a9577b07baf913c3d9d9c9acde1e615815caf401e07c0f6d957ebb878ec79e81"
+    },
+    {
+      "path": "test/real/real_183_frame_000260.jpg",
+      "label": "real",
+      "source_ids": [
+        "183"
+      ],
+      "sha256": "8bae4267235551de15bafbced5cdc1c77d898a034143250412e9d335a02676a8"
+    },
+    {
+      "path": "test/real/real_183_frame_000325.jpg",
+      "label": "real",
+      "source_ids": [
+        "183"
+      ],
+      "sha256": "2fd7b9432fc433899906721882e73f405745d44335022e344fa91f564a91ef4e"
+    },
+    {
+      "path": "test/real/real_253_frame_000083.jpg",
+      "label": "real",
+      "source_ids": [
+        "253"
+      ],
+      "sha256": "0d35b63a14572d9c3330338e52dea1836180f90f80a5540c539d9e52809290a0"
+    },
+    {
+      "path": "test/real/real_253_frame_000167.jpg",
+      "label": "real",
+      "source_ids": [
+        "253"
+      ],
+      "sha256": "f897de68f7e39132447d2a8aac5e405e15bb1b1be2dae453064a9ae08950f495"
+    },
+    {
+      "path": "test/real/real_253_frame_000250.jpg",
+      "label": "real",
+      "source_ids": [
+        "253"
+      ],
+      "sha256": "c2433f169d6286e003ba952230fc8101ed47336d73ec2d97dfda04ce3f557fdc"
+    },
+    {
+      "path": "test/real/real_253_frame_000334.jpg",
+      "label": "real",
+      "source_ids": [
+        "253"
+      ],
+      "sha256": "ef9e10ab67d6f3636bf68ca1cbb0b659e4cf67b2c63109362aa632b9d3eebdbe"
+    },
+    {
+      "path": "test/real/real_253_frame_000417.jpg",
+      "label": "real",
+      "source_ids": [
+        "253"
+      ],
+      "sha256": "e5d39239b505293186363e98baf48108c9490f289e18b0fcaac516a0ac5a08ff"
+    },
+    {
+      "path": "train/fake/fake_210_241_frame_000139.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "13d47c705ab703b36ab90383f84c35008a69ba7df592a5da59c47cf26e4dcce8"
+    },
+    {
+      "path": "train/fake/fake_210_241_frame_000279.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "aec6e6f9aa1217a8d879dfe02f4e1cdb407a09df55f26be90cc47fcc81c192ec"
+    },
+    {
+      "path": "train/fake/fake_210_241_frame_000419.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "4aca1b7639a17ba8414c61bd5b1cd9b8d8e172629117d8b9a38a0776cd591ec8"
+    },
+    {
+      "path": "train/fake/fake_210_241_frame_000559.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "6e6b7db034cc5528b6311d5a47d37938137f90bc62ffc953347833603d5a86ef"
+    },
+    {
+      "path": "train/fake/fake_210_241_frame_000699.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "eecf210d8d1160b367ac6c30266b6de6a7c2a79306388a168eae9444a5c71f1d"
+    },
+    {
+      "path": "train/fake/fake_241_210_frame_000048.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "dbe55a2e3c9a5569e89a27764c32ad66d9b13b715c1c7fc734f6500b7d74d490"
+    },
+    {
+      "path": "train/fake/fake_241_210_frame_000097.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "a4611d1530313ceef372b8cf0d4595d1f1ccf23eb9d191d96cb76d063b100c29"
+    },
+    {
+      "path": "train/fake/fake_241_210_frame_000146.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "f0945cebbdc2d738052025058dacb750b2299448c07e0c1868525f17dcf77bf0"
+    },
+    {
+      "path": "train/fake/fake_241_210_frame_000194.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "15983619e4fbffb13548aded2dfb0266868d1fd20ae54bdad143f8d64518ffb8"
+    },
+    {
+      "path": "train/fake/fake_241_210_frame_000243.jpg",
+      "label": "fake",
+      "source_ids": [
+        "210",
+        "241"
+      ],
+      "sha256": "c02f775e597bb7f705e06e58a7da52bbec69e13f0394e024cc0f55ba698c64da"
+    },
+    {
+      "path": "train/fake/fake_252_266_frame_000095.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "1142831ee81b3e7d2dac46a1e0efb6e889b01efd50b8388b74c412365b63f9a1"
+    },
+    {
+      "path": "train/fake/fake_252_266_frame_000190.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "c941109bcba00f61f94f8c18c9933387d049326d34f563d1e07a46857f0e443d"
+    },
+    {
+      "path": "train/fake/fake_252_266_frame_000286.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "040f01ea9608073842f6744ec35c116e005c87763398dca3ecf405c1fd2e0ad7"
+    },
+    {
+      "path": "train/fake/fake_252_266_frame_000381.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "61c2bd3dfcdd7051221f52bb965f413c92987246f3f8086228b2a36c36111e29"
+    },
+    {
+      "path": "train/fake/fake_252_266_frame_000476.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "c144eda36707e7c49422c841ddce94ba588076a40a56a51a15f1d014c1b965c7"
+    },
+    {
+      "path": "train/fake/fake_266_252_frame_000077.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "cb39eb914510928314603a06be84d2aecb6435b895d68418eba21733ba56e507"
+    },
+    {
+      "path": "train/fake/fake_266_252_frame_000155.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "bb4f0afb32795c4b5c1b825999cc34ea0c83b2a94a19de69889dc2762f796570"
+    },
+    {
+      "path": "train/fake/fake_266_252_frame_000232.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "b4fa38da7f8968e19c830e9c7ba530a6eb8f5889e50570d2d2002f5fe2884957"
+    },
+    {
+      "path": "train/fake/fake_266_252_frame_000310.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "7acb32f08c6fc4bf385e3edf0f8baebc1bdd6c0965ba829e8fe6874d607a82e4"
+    },
+    {
+      "path": "train/fake/fake_266_252_frame_000387.jpg",
+      "label": "fake",
+      "source_ids": [
+        "252",
+        "266"
+      ],
+      "sha256": "beaf33ef70ed353dae9bed6e711b7de06935fdf7e0c06702ea78f54872d72ae1"
+    },
+    {
+      "path": "train/fake/fake_469_481_frame_000069.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "e46fb44a9faecc3be1de7ac085a38c051807a5bf08fe2efe76c008f6cdf389fb"
+    },
+    {
+      "path": "train/fake/fake_469_481_frame_000138.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "503f90de216b3151d0ed084094278f7a3a44d52100d2e58c071069702a5f7813"
+    },
+    {
+      "path": "train/fake/fake_469_481_frame_000207.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "2e6df142c2794ea59107489811cbcb595433f477224cfe8a232eac7df382e8e6"
+    },
+    {
+      "path": "train/fake/fake_469_481_frame_000276.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "c930f86222c2e462347ac330eb1bd57c56ae4f67e5dd69f329c937ff3f17d9f2"
+    },
+    {
+      "path": "train/fake/fake_469_481_frame_000345.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "b257db39be68dbeadbb8f70722baa8e66696d323d61ed2c6168654ff0ec3476c"
+    },
+    {
+      "path": "train/fake/fake_481_469_frame_000069.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "db90c17c24b9d2f4d1d655e85ef68fb363108e39f82be06568aef5a8053d036d"
+    },
+    {
+      "path": "train/fake/fake_481_469_frame_000138.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "92c62fc741eeeb6aa6a6fa48acacb6fbd58250dddccfa14f16031353c262aeb2"
+    },
+    {
+      "path": "train/fake/fake_481_469_frame_000207.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "b128a245cc453b7f0c73c3bf2cf94f5de0d7d1cdef964b9efb1fe13134eaa77b"
+    },
+    {
+      "path": "train/fake/fake_481_469_frame_000276.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "0673b7571a73c1678a7bce03262314bea8019827f0d16946d14cfcaca5571669"
+    },
+    {
+      "path": "train/fake/fake_481_469_frame_000345.jpg",
+      "label": "fake",
+      "source_ids": [
+        "469",
+        "481"
+      ],
+      "sha256": "41539bfd4e29c0726083e4501d8d438660bbd6c04a39f384ffa7d8315a50309c"
+    },
+    {
+      "path": "train/fake/fake_585_599_frame_000059.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "fba9a0ac5257d866e115510183f893b87134c7f6742278850f13a5cc6af4bfbb"
+    },
+    {
+      "path": "train/fake/fake_585_599_frame_000119.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "bb7ddab02248381f41b050e902e7a6b52ddd0acb7566bb094a0e790b47ebcb1a"
+    },
+    {
+      "path": "train/fake/fake_585_599_frame_000179.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "9b28510f0b02d16ad6fa31d41e70f7f069829fe6aa52da0b39523ba7b5c5c704"
+    },
+    {
+      "path": "train/fake/fake_585_599_frame_000239.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "cb5a2e2cc78e94aeb6bb480434f64b023a13895acfcfd57799d1d7601edc21e8"
+    },
+    {
+      "path": "train/fake/fake_585_599_frame_000299.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "960800f87d16e2f772a73eeca572899026f60d6175d6c8775927f8a84c3f94d2"
+    },
+    {
+      "path": "train/fake/fake_599_585_frame_000066.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "7573248877f3ae28e2775ca6e0259142f5a69fb5858451d0bd58b09e1fbbf3b4"
+    },
+    {
+      "path": "train/fake/fake_599_585_frame_000132.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "0730ad835c442fee81e4f3be93b573937225222667fbfd72c587d7fd00794438"
+    },
+    {
+      "path": "train/fake/fake_599_585_frame_000199.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "ca9dee37a282e3617d3f2e9c5c108beedcc4e4fd37514a420e1e8b808aa882d5"
+    },
+    {
+      "path": "train/fake/fake_599_585_frame_000265.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "0203db4baea81f899008c57374ad1a9bd2cd68bc054ffd33977a4d5d677979d1"
+    },
+    {
+      "path": "train/fake/fake_599_585_frame_000331.jpg",
+      "label": "fake",
+      "source_ids": [
+        "585",
+        "599"
+      ],
+      "sha256": "964bc4378b37a42d7ccb81c4af419502f1320f9b129f8bc9f4bc8360d0b2e4c1"
+    },
+    {
+      "path": "train/fake/fake_672_720_frame_000090.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "1b00704d55e2ec2a47cb34e8f82b62c83a816a7c5fb73f6f55a430d94969c89f"
+    },
+    {
+      "path": "train/fake/fake_672_720_frame_000180.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "417856f5dbaa406f581e0b76f4a5496b909ce03f67f681d8541b590249508ce7"
+    },
+    {
+      "path": "train/fake/fake_672_720_frame_000270.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "4848a7ca8f9e4235bacb10931e541938b1e977323c2b8cd1b9e12d8cd8ef3128"
+    },
+    {
+      "path": "train/fake/fake_672_720_frame_000360.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "93163f3f94f6e64bbf76b147ad0a7e627aa51c9d347bb16cc5c6b211a35cd0ed"
+    },
+    {
+      "path": "train/fake/fake_672_720_frame_000450.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "73fa6265ce7cd20fb4ddd1f7aa206f5dbb822d8368416e4677d7abbf2c7a489c"
+    },
+    {
+      "path": "train/fake/fake_720_672_frame_000094.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "ad66f42b397e73315727af34e057db63b3b87efea0b39303182548d7acac26ee"
+    },
+    {
+      "path": "train/fake/fake_720_672_frame_000188.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "67b46b1568fcc7d86b62f06a0ac7d0a915e33d27f82d65d31c533cbc0a7e5787"
+    },
+    {
+      "path": "train/fake/fake_720_672_frame_000282.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "f6c4b3cc4289500143b47d09e3d09140dae2eb41cb207684a30dc8662423941c"
+    },
+    {
+      "path": "train/fake/fake_720_672_frame_000376.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "6f9ad5991a61d6636ad9c09dfc0a8c38920decfade5ea4e96f075e3bd8244c6c"
+    },
+    {
+      "path": "train/fake/fake_720_672_frame_000470.jpg",
+      "label": "fake",
+      "source_ids": [
+        "672",
+        "720"
+      ],
+      "sha256": "7d1520186bbcb217c5ef7e825a6c2cc7c45557cfb3cea33099f05dfd4cf397fe"
+    },
+    {
+      "path": "train/fake/fake_828_830_frame_000053.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "921456b40371234d22a3a78c1f04e8d217148d9b70464b2a94c7c183f81f6b76"
+    },
+    {
+      "path": "train/fake/fake_828_830_frame_000106.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "eff8533b87ea3a9f98229dafc0b6c884bf657fa53c10172c99077029362e3ff3"
+    },
+    {
+      "path": "train/fake/fake_828_830_frame_000159.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "bc42c939bc4a540c63bd546f604433b53c60bfd41306cdc1302d014e31ec2c5a"
+    },
+    {
+      "path": "train/fake/fake_828_830_frame_000212.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "faad51a27094142a95d99f58228480c7c043267020c44aea18352ffd11b308a1"
+    },
+    {
+      "path": "train/fake/fake_828_830_frame_000265.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "2ca497fe7537232469fe841a32f466fbf19c75685d5e4a0a0a65bde2784fb8b9"
+    },
+    {
+      "path": "train/fake/fake_830_828_frame_000085.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "60562ce567d378df43df7c9059c69603cfc9c44936f229e59f90db38facfc0df"
+    },
+    {
+      "path": "train/fake/fake_830_828_frame_000170.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "fd82413888873e4a576658b81e373f408dbc3193f556b0433f64ff9edee4bc67"
+    },
+    {
+      "path": "train/fake/fake_830_828_frame_000255.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "6cb5328f61f075254df4d800ff53cee8ee92ecc41f1fced9a57fd14dccbbe28f"
+    },
+    {
+      "path": "train/fake/fake_830_828_frame_000340.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "f4392b7bc242796798ba01884bd43a41deb75feaf1ad7050a481a68268adba96"
+    },
+    {
+      "path": "train/fake/fake_830_828_frame_000425.jpg",
+      "label": "fake",
+      "source_ids": [
+        "828",
+        "830"
+      ],
+      "sha256": "edf446310ad268bee626298730ed57f29312100c14fd1730b9eb9382f6c0a5d8"
+    },
+    {
+      "path": "train/fake/fake_866_878_frame_000084.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "4ed3676caab1208ff6425a2b5659779b75dfd82a0484a4bb1af6edb8dd89f02f"
+    },
+    {
+      "path": "train/fake/fake_866_878_frame_000169.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "89cc4597a4cfa964688f73267896856cf87eb655b0c2d976ebf431ea4e7fa551"
+    },
+    {
+      "path": "train/fake/fake_866_878_frame_000254.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "70bdd30f6fc72b02ae11f123b9e7903d79fdf31e382f18a5f12c2f7d56a34551"
+    },
+    {
+      "path": "train/fake/fake_866_878_frame_000339.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "72680d774b5ac24e02383cf836c0e615aa005f5d62787ae83dac3500f9d52a7b"
+    },
+    {
+      "path": "train/fake/fake_866_878_frame_000424.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "69176b20c73a3a47706f29202b3f67b431b964bd49384b79d0771b2ae2274434"
+    },
+    {
+      "path": "train/fake/fake_878_866_frame_000122.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "c53848c5bc9d89c994463675cede26555005c766a541115397ba19d63137be3f"
+    },
+    {
+      "path": "train/fake/fake_878_866_frame_000245.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "214b5335a81b3711176a8025940e60ce66314a5df16c5c04d909c8545ae78fdc"
+    },
+    {
+      "path": "train/fake/fake_878_866_frame_000368.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "4f63232d9d7cc5ca37d8b60d78c25fb6c8e254b8e742ed592ed37945a8dae8ae"
+    },
+    {
+      "path": "train/fake/fake_878_866_frame_000490.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "f035c67f22afcf380157964db6fdd94b3846f9fc23c7e30d3ba429cdaf7e9bae"
+    },
+    {
+      "path": "train/fake/fake_878_866_frame_000613.jpg",
+      "label": "fake",
+      "source_ids": [
+        "866",
+        "878"
+      ],
+      "sha256": "1b3780062d1a97e9b02d5390f665580f2d20a71e36f4bc66a13027574f938a9c"
+    },
+    {
+      "path": "train/real/real_210_frame_000139.jpg",
+      "label": "real",
+      "source_ids": [
+        "210"
+      ],
+      "sha256": "2315e7928745db574016e3c9e0b256213cb4ec315707e7fd9cc28b07b453aafc"
+    },
+    {
+      "path": "train/real/real_210_frame_000279.jpg",
+      "label": "real",
+      "source_ids": [
+        "210"
+      ],
+      "sha256": "27498b14c04654f331820a3ff012e9098f7ac675163537fbbac2c43e749a9cec"
+    },
+    {
+      "path": "train/real/real_210_frame_000419.jpg",
+      "label": "real",
+      "source_ids": [
+        "210"
+      ],
+      "sha256": "61d112d739b56efb48b01ea625699094475e248a07cf53d9d925ff58b62beff6"
+    },
+    {
+      "path": "train/real/real_210_frame_000559.jpg",
+      "label": "real",
+      "source_ids": [
+        "210"
+      ],
+      "sha256": "0c37715a4c17e2064917e335756e61a90ecc314d245beb5eb0eab09e9fd99417"
+    },
+    {
+      "path": "train/real/real_210_frame_000699.jpg",
+      "label": "real",
+      "source_ids": [
+        "210"
+      ],
+      "sha256": "b4a943dc261c632dd9d44cfc5fe2f52c66fe9244def151d8c9b740b322fc82e4"
+    },
+    {
+      "path": "train/real/real_241_frame_000048.jpg",
+      "label": "real",
+      "source_ids": [
+        "241"
+      ],
+      "sha256": "3ccdc100a6787269aedb2be53c1d395ed57aebab20376b650650399cbb3ce917"
+    },
+    {
+      "path": "train/real/real_241_frame_000097.jpg",
+      "label": "real",
+      "source_ids": [
+        "241"
+      ],
+      "sha256": "223537a4f32667689b17baa215bb01ebba425b3e5ea2e6766104b9e5d1f14691"
+    },
+    {
+      "path": "train/real/real_241_frame_000146.jpg",
+      "label": "real",
+      "source_ids": [
+        "241"
+      ],
+      "sha256": "7a64d9f694e780c408b544432e34e8e5fe5fd5085ecc54520cbefd291380741b"
+    },
+    {
+      "path": "train/real/real_241_frame_000194.jpg",
+      "label": "real",
+      "source_ids": [
+        "241"
+      ],
+      "sha256": "2068e31d7aeb2384c269931476c43fb394ea7649a3d373326579aa3478ff0115"
+    },
+    {
+      "path": "train/real/real_241_frame_000243.jpg",
+      "label": "real",
+      "source_ids": [
+        "241"
+      ],
+      "sha256": "84a292dfa05c8c5a27b4e5d89c9ba26cca06de85256bb3aedaaebf3d7811ed5d"
+    },
+    {
+      "path": "train/real/real_252_frame_000095.jpg",
+      "label": "real",
+      "source_ids": [
+        "252"
+      ],
+      "sha256": "61c9ec5c54e97cfdeb22bac90ec3f1a98ccaabebdd33b27478d0ddadb60be77b"
+    },
+    {
+      "path": "train/real/real_252_frame_000190.jpg",
+      "label": "real",
+      "source_ids": [
+        "252"
+      ],
+      "sha256": "904f1c27354435e7c43078e713a7b70467a720c91ea266ce10312098343595fc"
+    },
+    {
+      "path": "train/real/real_252_frame_000286.jpg",
+      "label": "real",
+      "source_ids": [
+        "252"
+      ],
+      "sha256": "0d1ad8e01bff79664c21f85a4fda933c9c0a98b7034841a9484779e4fcfbcc44"
+    },
+    {
+      "path": "train/real/real_252_frame_000381.jpg",
+      "label": "real",
+      "source_ids": [
+        "252"
+      ],
+      "sha256": "42bf881be22841c61bdef60205a8fca9cd290ff5d532cc8e8d7925c9ee86d094"
+    },
+    {
+      "path": "train/real/real_252_frame_000476.jpg",
+      "label": "real",
+      "source_ids": [
+        "252"
+      ],
+      "sha256": "8a1dc52718b97a46b8d704e47b360ab590e334fde9d06567002c438b045fa71a"
+    },
+    {
+      "path": "train/real/real_266_frame_000077.jpg",
+      "label": "real",
+      "source_ids": [
+        "266"
+      ],
+      "sha256": "918400b04b1de087a577b25163b4112d47b067d53981bf8022b6094f2fa0c766"
+    },
+    {
+      "path": "train/real/real_266_frame_000155.jpg",
+      "label": "real",
+      "source_ids": [
+        "266"
+      ],
+      "sha256": "9b382b7734805a7e8b75bb0a6139c4c3580177831603227af4cfba80b2e82e96"
+    },
+    {
+      "path": "train/real/real_266_frame_000232.jpg",
+      "label": "real",
+      "source_ids": [
+        "266"
+      ],
+      "sha256": "c10ca2503cd377fca18a4a9bc72de8dafc746230c459cf5987496d1d8aa47dc7"
+    },
+    {
+      "path": "train/real/real_266_frame_000310.jpg",
+      "label": "real",
+      "source_ids": [
+        "266"
+      ],
+      "sha256": "5c2792cc4e394eeaa7409f5acb0c5f9cbffc2f3f6a0ffbdd3b9ba5621a94d0de"
+    },
+    {
+      "path": "train/real/real_266_frame_000387.jpg",
+      "label": "real",
+      "source_ids": [
+        "266"
+      ],
+      "sha256": "9c03bc582faeb575b48d682ee767601e3ca159eb10cd88d8cdec28c45db69441"
+    },
+    {
+      "path": "train/real/real_469_frame_000069.jpg",
+      "label": "real",
+      "source_ids": [
+        "469"
+      ],
+      "sha256": "561b11aae449f856e9938612d5fe07ffd061556b5bdf07ca54fa488c445ddbe1"
+    },
+    {
+      "path": "train/real/real_469_frame_000138.jpg",
+      "label": "real",
+      "source_ids": [
+        "469"
+      ],
+      "sha256": "04ed95bc6293c5ef4d2ca8ab8d8e36a9c4c50278fd720f94fbceee2120a9c8c3"
+    },
+    {
+      "path": "train/real/real_469_frame_000207.jpg",
+      "label": "real",
+      "source_ids": [
+        "469"
+      ],
+      "sha256": "b1bb5276809e7392b0c6fe03fe849ebc23884730b7439aec747eb34c6adb24c1"
+    },
+    {
+      "path": "train/real/real_469_frame_000276.jpg",
+      "label": "real",
+      "source_ids": [
+        "469"
+      ],
+      "sha256": "8cb36219b1ce5124d6d0a394e951f9e76371eca186638ae9ae497496b716b7ee"
+    },
+    {
+      "path": "train/real/real_469_frame_000345.jpg",
+      "label": "real",
+      "source_ids": [
+        "469"
+      ],
+      "sha256": "242a5c291ddd4273e2511f921c072beba1dacbe396e3d5056228773c598b76d7"
+    },
+    {
+      "path": "train/real/real_481_frame_000069.jpg",
+      "label": "real",
+      "source_ids": [
+        "481"
+      ],
+      "sha256": "544c91cb15e35d1284adbc539909c89b8fc078bfaa7f15c47b1f967bd22475b3"
+    },
+    {
+      "path": "train/real/real_481_frame_000138.jpg",
+      "label": "real",
+      "source_ids": [
+        "481"
+      ],
+      "sha256": "818eb53469d6b09f59a4a3cc6aa99b3a6d5c55aa2e052f1c25832dd99bc63f05"
+    },
+    {
+      "path": "train/real/real_481_frame_000207.jpg",
+      "label": "real",
+      "source_ids": [
+        "481"
+      ],
+      "sha256": "c4a6c1584443c716b89882edff4d315ce1343689b3f5a14481b589676e4fdb90"
+    },
+    {
+      "path": "train/real/real_481_frame_000276.jpg",
+      "label": "real",
+      "source_ids": [
+        "481"
+      ],
+      "sha256": "4646e28e16d96359c2420bc8d136ce0d18f8dc0710d86eebdff3a18fbe1c899c"
+    },
+    {
+      "path": "train/real/real_481_frame_000345.jpg",
+      "label": "real",
+      "source_ids": [
+        "481"
+      ],
+      "sha256": "9c71379bf5f825f815267203ec7cc8ecb1cf40bbd9668593554798a17b59434a"
+    },
+    {
+      "path": "train/real/real_585_frame_000059.jpg",
+      "label": "real",
+      "source_ids": [
+        "585"
+      ],
+      "sha256": "99c729f761b7338c5b3daa7fc1f3b04bae3b36506760d887a9ea43de1f85f0c3"
+    },
+    {
+      "path": "train/real/real_585_frame_000119.jpg",
+      "label": "real",
+      "source_ids": [
+        "585"
+      ],
+      "sha256": "a24a681e44cd9e52164d2aa7451c5b36595ded50f45a5019947e2da5a4239b36"
+    },
+    {
+      "path": "train/real/real_585_frame_000179.jpg",
+      "label": "real",
+      "source_ids": [
+        "585"
+      ],
+      "sha256": "046081ae57069da15bd0d58796289ceac5d39cf167cd43b7815917baba1f9f95"
+    },
+    {
+      "path": "train/real/real_585_frame_000239.jpg",
+      "label": "real",
+      "source_ids": [
+        "585"
+      ],
+      "sha256": "3fa7ba28a5d066e08642d7a1192207a11e5ffcd6c9684d6d7a4595db05e23ee6"
+    },
+    {
+      "path": "train/real/real_585_frame_000299.jpg",
+      "label": "real",
+      "source_ids": [
+        "585"
+      ],
+      "sha256": "cd7692b2d807237b15a7afe741012cc9cb6376a4fd61ac7d92533243d6b531dc"
+    },
+    {
+      "path": "train/real/real_599_frame_000066.jpg",
+      "label": "real",
+      "source_ids": [
+        "599"
+      ],
+      "sha256": "e31384dada734993c76ea4772f8492ef67bbc42144dc3df417c3c1c944374b80"
+    },
+    {
+      "path": "train/real/real_599_frame_000132.jpg",
+      "label": "real",
+      "source_ids": [
+        "599"
+      ],
+      "sha256": "0ac2e28cb84d5f87801718beac6f61c3304c11db1bc0861a2fcbdee883da04e1"
+    },
+    {
+      "path": "train/real/real_599_frame_000199.jpg",
+      "label": "real",
+      "source_ids": [
+        "599"
+      ],
+      "sha256": "5ba5ab69e52cf03302bb5f10301ec4e674292bf4f265a9769187b79212cd617b"
+    },
+    {
+      "path": "train/real/real_599_frame_000265.jpg",
+      "label": "real",
+      "source_ids": [
+        "599"
+      ],
+      "sha256": "cf32a8c2884de49fd4c49783f92897a3835f49de30eb5a2ac9d625713a4ae34e"
+    },
+    {
+      "path": "train/real/real_599_frame_000331.jpg",
+      "label": "real",
+      "source_ids": [
+        "599"
+      ],
+      "sha256": "eea72fcbf4514c85bb13b617883b9e313b013bb8f417eda93a2ff6309c66062a"
+    },
+    {
+      "path": "train/real/real_672_frame_000090.jpg",
+      "label": "real",
+      "source_ids": [
+        "672"
+      ],
+      "sha256": "d069e77fdbc2332bfb9c9f784c1ca0dd2635542950c5f903ffb3d8c8c35c1bce"
+    },
+    {
+      "path": "train/real/real_672_frame_000180.jpg",
+      "label": "real",
+      "source_ids": [
+        "672"
+      ],
+      "sha256": "07988dc24f8cff1d9ec211d4aa1f335db15d06af475267d72fd1a943a8ca45a4"
+    },
+    {
+      "path": "train/real/real_672_frame_000270.jpg",
+      "label": "real",
+      "source_ids": [
+        "672"
+      ],
+      "sha256": "6e99507ffabddd17aa3c3ff050224bbece76f58ac7c9a839b2b7f33f2b0eff23"
+    },
+    {
+      "path": "train/real/real_672_frame_000360.jpg",
+      "label": "real",
+      "source_ids": [
+        "672"
+      ],
+      "sha256": "d63e2e23f0305b35fd18c36c92ffb1d77a88fa239cf226fd8e08db550b30cbc9"
+    },
+    {
+      "path": "train/real/real_672_frame_000450.jpg",
+      "label": "real",
+      "source_ids": [
+        "672"
+      ],
+      "sha256": "3c26ff92fadd5832f72eb01dbbf7d83cc9546b8dd44221e2ae9e14d405fad2d4"
+    },
+    {
+      "path": "train/real/real_720_frame_000094.jpg",
+      "label": "real",
+      "source_ids": [
+        "720"
+      ],
+      "sha256": "5d3263a976b183ee846d4c12df27e5e2cc0507e9f7ea3acb91a1341aa55841fb"
+    },
+    {
+      "path": "train/real/real_720_frame_000188.jpg",
+      "label": "real",
+      "source_ids": [
+        "720"
+      ],
+      "sha256": "f69007408693f454699c74b20ad74b0fe70eeb625c732da1924638511c679ac3"
+    },
+    {
+      "path": "train/real/real_720_frame_000282.jpg",
+      "label": "real",
+      "source_ids": [
+        "720"
+      ],
+      "sha256": "477b3a5fc12a4330b54acf5835d61928d3c3a7a43e5ad26561adf693144d6ef2"
+    },
+    {
+      "path": "train/real/real_720_frame_000376.jpg",
+      "label": "real",
+      "source_ids": [
+        "720"
+      ],
+      "sha256": "d52da575da99bd67d95360f98fadac920c4b1a272fc1b81762e5adcbd173d9c6"
+    },
+    {
+      "path": "train/real/real_720_frame_000470.jpg",
+      "label": "real",
+      "source_ids": [
+        "720"
+      ],
+      "sha256": "ca5837123a2ee5d9a9095dbd950ab46e4fa94ce3ef265e8bfb24d0d12f1f75df"
+    },
+    {
+      "path": "train/real/real_828_frame_000053.jpg",
+      "label": "real",
+      "source_ids": [
+        "828"
+      ],
+      "sha256": "4f78bf8803ff7fe8ea128e39d926863bb514836bfd2d56cacee2339ac3dfce47"
+    },
+    {
+      "path": "train/real/real_828_frame_000106.jpg",
+      "label": "real",
+      "source_ids": [
+        "828"
+      ],
+      "sha256": "19ec3c93f800e65f48336bfc7f45f2b06b3b448d718f34bc040f46ac0b86279c"
+    },
+    {
+      "path": "train/real/real_828_frame_000159.jpg",
+      "label": "real",
+      "source_ids": [
+        "828"
+      ],
+      "sha256": "0ec816b44c0c9d13eb242ab4b365acc1a63e6f50cc094fe866fe247707a69789"
+    },
+    {
+      "path": "train/real/real_828_frame_000212.jpg",
+      "label": "real",
+      "source_ids": [
+        "828"
+      ],
+      "sha256": "18ce0b3962e75a5df34d5f1bafc3992e7449b831d3d94e8fb9b25913cd0a1079"
+    },
+    {
+      "path": "train/real/real_828_frame_000265.jpg",
+      "label": "real",
+      "source_ids": [
+        "828"
+      ],
+      "sha256": "0582806da49eeae5e16cd1f959752719671a82f2cc744921786d699182147751"
+    },
+    {
+      "path": "train/real/real_830_frame_000085.jpg",
+      "label": "real",
+      "source_ids": [
+        "830"
+      ],
+      "sha256": "fe7e1c5d4ded6cf29b72679e15618bb7ff098beace00ec53850ac18d4a339581"
+    },
+    {
+      "path": "train/real/real_830_frame_000170.jpg",
+      "label": "real",
+      "source_ids": [
+        "830"
+      ],
+      "sha256": "3e934637243728a2b1071681f74f678b2871c6d65c06ed695c9af32d15a0f9d9"
+    },
+    {
+      "path": "train/real/real_830_frame_000255.jpg",
+      "label": "real",
+      "source_ids": [
+        "830"
+      ],
+      "sha256": "ab939cbae8c63492a3710fc75114a342e237c8a3f7e2d363352c7089b697d56d"
+    },
+    {
+      "path": "train/real/real_830_frame_000340.jpg",
+      "label": "real",
+      "source_ids": [
+        "830"
+      ],
+      "sha256": "5d0016b24cc42d10465d3aa8cbfbe33c89150ac42cb3b1a1d5795b64a282a17e"
+    },
+    {
+      "path": "train/real/real_830_frame_000425.jpg",
+      "label": "real",
+      "source_ids": [
+        "830"
+      ],
+      "sha256": "1526c67fb68e3c48bcffb7640cafed57cc30472b1708335294229d251832e779"
+    },
+    {
+      "path": "train/real/real_866_frame_000084.jpg",
+      "label": "real",
+      "source_ids": [
+        "866"
+      ],
+      "sha256": "1dbe881bbcc8f2f62fbcee681d8e679a32d846cd50842fbfadc77ff508b78aa4"
+    },
+    {
+      "path": "train/real/real_866_frame_000169.jpg",
+      "label": "real",
+      "source_ids": [
+        "866"
+      ],
+      "sha256": "07c85db7e821b48e06d8e699d6a3f67742a2b5bcfd77f34b13e1e0c84006682a"
+    },
+    {
+      "path": "train/real/real_866_frame_000254.jpg",
+      "label": "real",
+      "source_ids": [
+        "866"
+      ],
+      "sha256": "4986c510d3b193a2265c58a4b4d233fe9d1caf3b1adc513887cceb7748dbf4e1"
+    },
+    {
+      "path": "train/real/real_866_frame_000339.jpg",
+      "label": "real",
+      "source_ids": [
+        "866"
+      ],
+      "sha256": "d4ca8be6e028bd8d60f9757bee0cab11cc88d5617cdcad461494ebf977a36343"
+    },
+    {
+      "path": "train/real/real_866_frame_000424.jpg",
+      "label": "real",
+      "source_ids": [
+        "866"
+      ],
+      "sha256": "819d0b8e6c8da5c51fc8a2b7553f4feb7762142e32e374c9966cc6cc084f48c5"
+    },
+    {
+      "path": "train/real/real_878_frame_000122.jpg",
+      "label": "real",
+      "source_ids": [
+        "878"
+      ],
+      "sha256": "8435862314054772fde751b9fd2761a97717adf5a7f749d660ac4cdb696dc965"
+    },
+    {
+      "path": "train/real/real_878_frame_000245.jpg",
+      "label": "real",
+      "source_ids": [
+        "878"
+      ],
+      "sha256": "401b8214a0e35a628f7e7852a57099e894662d8012b624c190b45b199051130d"
+    },
+    {
+      "path": "train/real/real_878_frame_000368.jpg",
+      "label": "real",
+      "source_ids": [
+        "878"
+      ],
+      "sha256": "5e1d76e348e09be9d56bf5c5c91d8a3b7e20c8cef9ec44a0e50df8fd18df91f8"
+    },
+    {
+      "path": "train/real/real_878_frame_000490.jpg",
+      "label": "real",
+      "source_ids": [
+        "878"
+      ],
+      "sha256": "f56fa04eab56373408428bd0a05a530c6109412945221a14a743bf6636481a62"
+    },
+    {
+      "path": "train/real/real_878_frame_000613.jpg",
+      "label": "real",
+      "source_ids": [
+        "878"
+      ],
+      "sha256": "9a4a9202f5bd5e1f47a0fd0c73430ea84593694055342a7a966ad3f8ae2ac2c4"
+    },
+    {
+      "path": "validation/fake/fake_339_392_frame_000076.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "a7f61249b7c25997b171252b2323514f89b3d82197c3be39da9e5a4841c206a3"
+    },
+    {
+      "path": "validation/fake/fake_339_392_frame_000152.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "e3280e835e67bccaf15ec86fcb8a24a3bce89f306db7209ff5e38ee7084a829b"
+    },
+    {
+      "path": "validation/fake/fake_339_392_frame_000228.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "21d1fc4716fe09f9bcfa2ca8250b588153662cd05d225aa8e85ea7a4a9593f65"
+    },
+    {
+      "path": "validation/fake/fake_339_392_frame_000304.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "206f2ec880e1dd7b145325458b30782496fb237dd96d9953e3d2334d334bc561"
+    },
+    {
+      "path": "validation/fake/fake_339_392_frame_000380.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "ff5a0f7c8452b6889ffb72e9f5b95148c362e1ad20858f64f41d07165c1d0b69"
+    },
+    {
+      "path": "validation/fake/fake_392_339_frame_000249.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "fe38e58afb5956d8a53c777cfa5fd344b9ddbf6b9cac59dad9128b805d54043d"
+    },
+    {
+      "path": "validation/fake/fake_392_339_frame_000498.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "86dc40f733a17c08b92022d0c75d13841c8ee698780cbfd49f434f4c2191ea24"
+    },
+    {
+      "path": "validation/fake/fake_392_339_frame_000748.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "4ef2c427c311cacaa116969c0407ee8e61d13a250466f8b31c3261926c9a0e78"
+    },
+    {
+      "path": "validation/fake/fake_392_339_frame_000997.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "9a898120b40ae3d395ff24619273127477d31b527956f953ed9f635d77823d2b"
+    },
+    {
+      "path": "validation/fake/fake_392_339_frame_001246.jpg",
+      "label": "fake",
+      "source_ids": [
+        "339",
+        "392"
+      ],
+      "sha256": "4a3370d453af36dfe2f1040a3567003f8db0143766858ba830601efe9e3105d5"
+    },
+    {
+      "path": "validation/real/real_339_frame_000076.jpg",
+      "label": "real",
+      "source_ids": [
+        "339"
+      ],
+      "sha256": "bdec8c0f2ee61146eeb0026ee3defd36aa07774beee98c647d90a3e263dbad25"
+    },
+    {
+      "path": "validation/real/real_339_frame_000152.jpg",
+      "label": "real",
+      "source_ids": [
+        "339"
+      ],
+      "sha256": "10070c9ef09e6e07555ed2eaf30187f5462ec08b4d66d44598ed566bc2d79064"
+    },
+    {
+      "path": "validation/real/real_339_frame_000228.jpg",
+      "label": "real",
+      "source_ids": [
+        "339"
+      ],
+      "sha256": "dd35419ec431fab46bf0bc8800531d3d55b30e8667a7923b5615582d20f2d33c"
+    },
+    {
+      "path": "validation/real/real_339_frame_000304.jpg",
+      "label": "real",
+      "source_ids": [
+        "339"
+      ],
+      "sha256": "e2725a5c05dc34609556b918cc3df1324d9c7b08f5791d9e1826da3140fbf391"
+    },
+    {
+      "path": "validation/real/real_339_frame_000380.jpg",
+      "label": "real",
+      "source_ids": [
+        "339"
+      ],
+      "sha256": "eb40c167515201b68483e158f8cac03901f58660de94cbc0eb673d3605ccca32"
+    },
+    {
+      "path": "validation/real/real_392_frame_000249.jpg",
+      "label": "real",
+      "source_ids": [
+        "392"
+      ],
+      "sha256": "04024c7ab78d3dd78bc3d59564185e90bd1f5ea0d8bcda7e23e94328cf4598a7"
+    },
+    {
+      "path": "validation/real/real_392_frame_000498.jpg",
+      "label": "real",
+      "source_ids": [
+        "392"
+      ],
+      "sha256": "96be9149a9c803a6e4b0bbfbc2d41ad99a6cd75ade50d6bda23ca5d0951a3794"
+    },
+    {
+      "path": "validation/real/real_392_frame_000748.jpg",
+      "label": "real",
+      "source_ids": [
+        "392"
+      ],
+      "sha256": "7829dd6b3d6f632ff5f9c3cb3063458d06cff4abb75f61002d4cad40f20db60b"
+    },
+    {
+      "path": "validation/real/real_392_frame_000997.jpg",
+      "label": "real",
+      "source_ids": [
+        "392"
+      ],
+      "sha256": "a84f472a683e93220043351142e6405b63e34a9b03ab5795883f470549d23795"
+    },
+    {
+      "path": "validation/real/real_392_frame_001246.jpg",
+      "label": "real",
+      "source_ids": [
+        "392"
+      ],
+      "sha256": "d8adaea6360ba855e83ce0ee78bab6692b13caacbc1c3ada9032ad001996665d"
+    }
+  ]
+}

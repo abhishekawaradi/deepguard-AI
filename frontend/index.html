@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101922">
+  <meta name="description" content="DeepGuard AI conversational forensic intelligence workspace">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>DeepGuard AI — Forensic Intelligence</title>
+  <link rel="stylesheet" href="style.css?v=20261212-liveshield">
+  <script type="module" src="app.js?v=20261212-liveshield"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="DeepGuard AI home">
+        <span class="brand-mark" aria-hidden="true">DG</span>
+        <span class="brand-copy">
+          <strong>DEEPGUARD AI</strong>
+          <span>EXAMINER WORKSPACE</span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <button id="themeToggleButton" class="theme-toggle" type="button" aria-label="Switch to dark theme">◐<span>Theme</span></button>
+        <span class="environment-tag"><span class="environment-dot" aria-hidden="true"></span> FORENSIC INTELLIGENCE</span>
+        <div id="accountArea" class="account-area" hidden>
+          <span class="account-copy">
+            <strong id="accountName">—</strong>
+            <span id="accountRole">—</span>
+          </span>
+          <button id="logoutButton" class="button button-quiet button-small" type="button">Sign out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="checkingView" class="checking-view" aria-live="polite">
+        <div class="checking-card">
+          <span class="eyebrow">SECURE SESSION</span>
+          <span class="checking-mark" aria-hidden="true">DG</span>
+          <h1 id="checkingTitle">Checking your session</h1>
+          <p id="checkingMessage">Verifying your examiner access with DeepGuard AI.</p>
+          <div id="checkingActions" class="button-row" hidden>
+            <button id="retrySessionButton" class="button button-primary" type="button">Retry connection</button>
+            <button id="useDifferentAccountButton" class="button button-quiet" type="button">Sign in</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="loginView" class="login-layout" aria-labelledby="loginHeading" hidden>
+        <div class="login-intro">
+          <span class="eyebrow">SECURE ANALYST ACCESS</span>
+          <h1 id="loginHeading">Your case register,<br><span>ready for review.</span></h1>
+          <p>Manage case evidence, run multimodal forensic analyses, and review saved investigations.</p>
+          <div class="intro-note">
+            <span class="intro-note-icon" aria-hidden="true">01</span>
+            <span><strong>Case-linked evidence</strong><small>Seven analysis modalities · backend reports</small></span>
+          </div>
+        </div>
+
+        <div class="login-card">
+          <div class="card-heading">
+            <span class="eyebrow">EXAMINER PORTAL</span>
+            <span class="card-index">01 / ACCESS</span>
+          </div>
+          <h2>Sign in</h2>
+          <p class="card-description">Use your DeepGuard analyst credentials.</p>
+
+          <form id="loginForm" novalidate>
+            <label class="field-label" for="loginUsername">Username</label>
+            <input id="loginUsername" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+
+            <label class="field-label" for="loginPassword">Password</label>
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+
+            <p id="loginMessage" class="message" role="alert" aria-live="polite" hidden></p>
+            <button id="loginButton" class="button button-primary button-wide" type="submit">
+              <span>Secure login</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p class="security-note"><span aria-hidden="true">●</span> Protected examiner access</p>
+          <button id="showRegisterButton" class="text-button" type="button">Create examiner account</button>
+          <form id="registerForm" class="register-form" novalidate hidden>
+            <div class="register-divider"><span class="eyebrow">NEW EXAMINER ACCOUNT</span></div>
+            <label class="field-label" for="registerUsername">Username</label>
+            <input id="registerUsername" name="username" type="text" autocomplete="username" required minlength="3">
+            <label class="field-label" for="registerEmail">Email</label>
+            <input id="registerEmail" name="email" type="email" autocomplete="email" required>
+            <label class="field-label" for="registerPassword">Password</label>
+            <input id="registerPassword" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="128">
+            <p id="registerMessage" class="message" role="alert" aria-live="polite" hidden></p>
+            <button id="registerButton" class="button button-primary button-wide" type="submit"><span>Create account</span><span aria-hidden="true">↗</span></button>
+            <button id="showLoginButton" class="text-button" type="button">Return to sign in</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="casesView" class="cases-view" aria-labelledby="casesHeading" hidden>
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow">INVESTIGATION REGISTER</span>
+            <h1 id="casesHeading">Investigation desk</h1>
+            <p>Manage cases, examine submitted evidence, and review case history.</p>
+          </div>
+          <div class="case-total" aria-live="polite">
+            <span id="caseCountValue" class="case-total-number">0</span>
+            <span id="caseCountLabel">CASES<br>IN REGISTER</span>
+          </div>
+        </div>
+
+        <nav class="workspace-tabs" aria-label="Investigation workspace">
+          <button id="chatTabButton" class="workspace-tab is-active" type="button" data-panel="chatPanel" aria-controls="chatPanel">Assistant</button>
+          <button id="automationTabButton" class="workspace-tab" type="button" data-panel="automationPanel">AI Automation</button>
+          <button id="liveShieldTabButton" class="workspace-tab" type="button" data-panel="liveShieldPanel" aria-controls="liveShieldPanel">LiveShield</button>
+          <button id="casesTabButton" class="workspace-tab" type="button" data-panel="casesPanel">Cases</button>
+          <button id="analysisTabButton" class="workspace-tab" type="button" data-panel="analysisPanel">Forensic analysis</button>
+          <button id="reportsTabButton" class="workspace-tab" type="button" data-panel="reportsPanel">Reports &amp; fusion</button>
+          <button id="labTabButton" class="workspace-tab" type="button" data-panel="labPanel">Explainability &amp; lab</button>
+        </nav>
+
+        <section id="chatPanel" class="workspace-panel chat-panel" aria-label="Conversational forensic assistant">
+          <div class="chat-layout">
+            <aside id="chatSidebar" class="chat-sidebar" aria-label="Conversation history">
+              <button id="chatNewButton" class="chat-new-button" type="button"><span aria-hidden="true">＋</span> New chat</button>
+              <label class="chat-search" for="chatHistorySearch">
+                <span aria-hidden="true">⌕</span>
+                <span class="visually-hidden">Search chat history</span>
+                <input id="chatHistorySearch" type="search" placeholder="Search conversations" autocomplete="off">
+              </label>
+              <span class="chat-section-label">RECENT</span>
+              <nav id="chatHistoryList" class="chat-history-list" aria-label="Recent conversations" aria-live="polite"></nav>
+              <div class="chat-sidebar-note">
+                <span class="chat-sidebar-mark" aria-hidden="true">DG</span>
+                <p>Case records stay access-controlled. Assistant explanations are investigative aids, not legal conclusions.</p>
+              </div>
+            </aside>
+
+            <section class="chat-main" aria-label="Current conversation">
+              <header class="chat-header">
+                <button id="chatSidebarToggle" class="chat-sidebar-toggle" type="button" aria-label="Open conversation history" aria-expanded="false">☰</button>
+                <div class="chat-heading-copy">
+                  <span class="eyebrow">DEEPGUARD AI</span>
+                  <h2 id="chatConversationTitle">Forensic assistant</h2>
+                </div>
+                <div class="chat-header-actions">
+                  <label class="chat-case-control" for="chatCaseSelect">
+                    <span>CASE CONTEXT</span>
+                    <select id="chatCaseSelect" aria-label="Select a case for a new conversation">
+                      <option value="">General conversation</option>
+                    </select>
+                  </label>
+                  <button id="chatMemoriesButton" class="button button-quiet button-small" type="button">Memories</button>
+                  <button id="chatDeskButton" class="button button-quiet button-small" type="button">Case desk</button>
+                </div>
+              </header>
+
+              <div id="chatMessageScroll" class="chat-message-scroll" tabindex="0" aria-label="Conversation messages">
+                <div id="chatWelcome" class="chat-welcome">
+                  <span class="chat-welcome-mark" aria-hidden="true">DG</span>
+                  <span class="eyebrow">MULTIMODAL FORENSIC INTELLIGENCE</span>
+                  <h1>What are we investigating?</h1>
+                  <p>Ask about saved evidence, forensic observations, provenance, or scam indicators. DeepGuard AI grounds findings in the records available to your account.</p>
+                  <div class="chat-prompt-grid" aria-label="Suggested prompts">
+                    <button class="chat-prompt" type="button" data-prompt="Summarize the evidence and analysis records in my linked case."><strong>Review a case</strong><span>Summarize saved evidence and analyses</span></button>
+                    <button class="chat-prompt" type="button" data-prompt="Explain the limitations and uncertainty in the linked analysis records."><strong>Understand limitations</strong><span>Separate observations from conclusions</span></button>
+                    <button class="chat-prompt" type="button" data-prompt="What should I verify before treating a suspicious URL as a phishing risk?"><strong>Investigate a scam</strong><span>Plan checks using recorded indicators</span></button>
+                    <button class="chat-prompt" type="button" data-prompt="Explain how SHA-256 and chain-of-custody records support evidence integrity."><strong>Check evidence integrity</strong><span>Understand hashes and custody records</span></button>
+                  </div>
+                </div>
+                <div id="chatMessages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions text"></div>
+              </div>
+
+              <div class="chat-composer-wrap">
+                <div id="chatAttachmentPreview" class="chat-attachment-preview" hidden></div>
+                <form id="chatComposer" class="chat-composer">
+                  <textarea id="chatInput" rows="1" maxlength="20000" placeholder="Ask DeepGuard AI about your investigation…" aria-label="Message DeepGuard AI"></textarea>
+                  <div class="chat-composer-toolbar">
+                    <div class="chat-attachment-controls">
+                      <button id="chatVoiceButton" class="chat-icon-button" type="button" aria-label="Record a voice message">🎙<span>Voice input</span></button>
+                      <button id="chatAttachButton" class="chat-icon-button" type="button" aria-label="Attach evidence file">＋<span>Attach evidence</span></button>
+                      <label class="visually-hidden" for="chatAnalysisMode">Analysis type for attached evidence</label>
+                      <select id="chatAnalysisMode" class="chat-mode-select" aria-label="Analysis type for attached evidence">
+                        <option value="image">Image forensics</option>
+                        <option value="video">Video analysis</option>
+                        <option value="audio">Audio analysis</option>
+                        <option value="apk">APK static analysis</option>
+                        <option value="text">OCR / scam text</option>
+                        <option value="provenance">Metadata / provenance</option>
+                      </select>
+                      <input id="chatFileInput" type="file" hidden>
+                    </div>
+                    <span class="chat-enter-hint">Enter to send · Shift+Enter for a new line</span>
+                    <button id="chatPauseVoiceButton" class="chat-stop-button" type="button" hidden>Pause voice</button>
+                    <button id="chatStopVoiceButton" class="chat-stop-button" type="button" hidden>Stop voice</button>
+                    <button id="chatStopButton" class="chat-stop-button" type="button" hidden>Stop</button>
+                    <button id="chatSendButton" class="chat-send-button" type="submit" aria-label="Send message">↑</button>
+                  </div>
+                </form>
+                <p id="chatStatus" class="chat-status" role="status" aria-live="polite"></p>
+                <div class="chat-voice-options">
+                  <span id="chatVoiceStatus" role="status">Local voice status is being checked…</span>
+                  <label><input id="chatSpeakRepliesToggle" type="checkbox"> Speak replies</label>
+                  <label><input id="chatContinuousVoiceToggle" type="checkbox"> Continuous voice</label>
+                  <span class="chat-local-voice-note">Voice recordings are transcribed locally and shown for review before sending.</span>
+                </div>
+                <div class="chat-live-call-row">
+                  <button id="chatLiveCallButton" type="button" class="chat-provider-check">Monitor shared call audio</button>
+                  <button id="chatStopLiveCallButton" type="button" class="chat-stop-button" hidden>Stop call monitor</button>
+                  <span id="chatLiveCallStatus" role="status" aria-live="polite">Call monitoring is off. Experimental – Not independently validated.</span>
+                </div>
+                <div class="chat-live-video-optin">
+                  <label><input id="chatLiveVideoToggle" type="checkbox"> Also screen shared call video frames (experimental)</label>
+                  <span id="chatLiveVideoStatus" role="status" aria-live="polite">Video frame screening is off.</span>
+                </div>
+                <small class="chat-live-call-note">Experimental – Not independently validated. Choose the call tab/window in the browser share prompt and enable its audio. Shared audio goes to the configured DeepGuard backend; video frames are sent only when you opt in above. Both are processed in memory and discarded. The prototypes may miss synthetic media or flag genuine media and cannot prove a caller’s identity.</small>
+                <div class="chat-provider-row">
+                  <span id="chatProviderStatus" role="status">Checking AI provider configuration…</span>
+                  <button id="chatProviderCheckButton" type="button" class="chat-provider-check">Test AI connection</button>
+                </div>
+                <small class="chat-provider-test-note">The default uses a local Ollama model. Testing sends only a short prompt to the selected provider.</small>
+                <label id="chatExternalConsentWrap" class="chat-external-consent">
+                  <input id="chatExternalConsent" type="checkbox">
+                  <span>Allow sending this message, earlier messages in this conversation, and authorized stored case findings to the configured external AI provider.</span>
+                </label>
+                <p class="chat-disclosure">The sample uses local inference and voice audio is sent only to the configured DeepGuard backend's local transcriber, then deleted after processing. A separately configured hosted text provider requires explicit consent for each message.</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <div id="chatMemoryOverlay" class="chat-memory-overlay" hidden>
+          <section class="chat-memory-dialog" role="dialog" aria-modal="true" aria-labelledby="chatMemoryTitle">
+            <header><div><span class="eyebrow">PERSONAL MODE ONLY</span><h2 id="chatMemoryTitle">Saved memories</h2></div><button id="chatMemoryClose" class="chat-memory-close" type="button" aria-label="Close memories">×</button></header>
+            <p>Only notes you save here are used for relevant personal conversations. Case-linked chats never receive personal memories. Do not save secrets or credentials.</p>
+            <form id="chatMemoryForm">
+              <label for="chatMemoryCategory">Category</label>
+              <select id="chatMemoryCategory"><option value="preference">Preference</option><option value="project">Project</option><option value="task">Current task</option><option value="decision">Technical decision</option></select>
+              <label for="chatMemoryContent">Memory</label>
+              <textarea id="chatMemoryContent" rows="3" maxlength="1200" required placeholder="Example: I prefer short explanations first, with detail when I ask."></textarea>
+              <div class="chat-memory-actions"><button id="chatMemoryCancelEdit" class="button button-quiet button-small" type="button" hidden>Cancel edit</button><button class="button button-primary button-small" type="submit">Save memory</button></div>
+            </form>
+            <p id="chatMemoryStatus" class="chat-memory-status" role="status" aria-live="polite"></p>
+            <div id="chatMemoryList" class="chat-memory-list"></div>
+          </section>
+        </div>
+
+        <section id="casesPanel" class="case-panel workspace-panel" aria-label="Investigation case list" hidden>
+          <div class="list-toolbar">
+            <div class="list-title">
+              <span class="eyebrow">CASE REGISTER</span>
+              <h2>All cases</h2>
+            </div>
+            <div class="list-controls">
+              <label class="search-box" for="caseSearch">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <span class="visually-hidden">Search cases</span>
+                <input id="caseSearch" type="search" placeholder="Search cases" autocomplete="off">
+              </label>
+              <label class="archive-toggle" for="showArchivedCases">
+                <input id="showArchivedCases" type="checkbox">
+                <span>Show archived</span>
+              </label>
+              <button id="newCaseButton" class="button button-primary" type="button">New case <span aria-hidden="true">+</span></button>
+              <button id="refreshCasesButton" class="button button-quiet" type="button">
+                <span class="refresh-icon" aria-hidden="true">↻</span><span>Refresh</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="caseManagerMount"></div>
+          <p id="caseListMessage" class="message list-message" role="status" aria-live="polite" hidden></p>
+
+          <div id="caseTableWrap" class="table-scroll">
+            <table class="case-table">
+              <thead>
+                <tr>
+                  <th scope="col">CASE NUMBER</th>
+                  <th scope="col">TITLE</th>
+                  <th scope="col">STATUS</th>
+                  <th scope="col">PRIORITY</th>
+                  <th scope="col">ANALYSES</th>
+                  <th scope="col">CREATED</th>
+                  <th scope="col">ACTIONS</th>
+                </tr>
+              </thead>
+              <tbody id="caseTableBody"></tbody>
+            </table>
+          </div>
+
+          <div id="caseEmptyState" class="empty-state" hidden>
+            <span class="empty-mark" aria-hidden="true">—</span>
+            <h3 id="emptyTitle">No cases in the register</h3>
+            <p id="emptyDescription">Cases available to your account will appear here.</p>
+          </div>
+          <div class="panel-footer"><span><span class="footer-mark" aria-hidden="true"></span> DeepGuard AI · Examiner workspace</span><span>CASE ACCESS IS ACCOUNT-SCOPED</span></div>
+        </section>
+
+        <section id="analysisPanel" class="workspace-panel feature-panel" aria-label="Forensic analysis" hidden>
+          <div class="feature-panel-heading">
+            <span class="eyebrow">FORENSIC ANALYSIS</span>
+            <h2 id="analysisModeTitle">Image deepfake analysis</h2>
+            <p>Choose a modality and an active case. Results and analysis history come from the DeepGuard API.</p>
+          </div>
+          <div id="analysisMount"></div>
+        </section>
+
+        <section id="reportsPanel" class="workspace-panel feature-panel" aria-label="Reports and cross-modal fusion" hidden>
+          <div class="feature-panel-heading">
+            <span class="eyebrow">CASE RECORD</span>
+            <h2>Reports &amp; fusion</h2>
+            <p>Review saved analyses, manage preserved history, and request the backend’s case-aware multimodal fusion.</p>
+          </div>
+          <div id="reportsMount"></div>
+        </section>
+
+        <section id="automationPanel" class="workspace-panel feature-panel" aria-label="Autonomous AI automation" hidden>
+          <div class="feature-panel-heading">
+            <span class="eyebrow">AUTONOMOUS SOAR &amp; TRIAGE</span>
+            <h2>AI Automation Command Center</h2>
+            <p>Drop mixed evidence, URLs, or ZIP bundles. DeepGuard automatically classifies modalities, decodes QR payloads, matches cross-case perceptual hashes, runs threat intelligence, and generates a SOAR playbook.</p>
+          </div>
+          <div id="automationMount"></div>
+        </section>
+
+        <section id="liveShieldPanel" class="workspace-panel feature-panel liveshield-panel" aria-label="LiveShield call analysis" hidden>
+          <div id="liveShieldMount"></div>
+        </section>
+
+        <section id="labPanel" class="workspace-panel feature-panel" aria-label="Explainability and benchmark lab" hidden>
+          <div class="feature-panel-heading">
+            <span class="eyebrow">SCIENTIFIC EVALUATION &amp; CALIBRATION</span>
+            <h2>Explainability &amp; Benchmark Lab</h2>
+            <p>Inspect real recorded prototype metrics, calibration readiness, and multi-signal forensic layers without inflated claims.</p>
+          </div>
+          <div id="labMount"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer"><span>DEEPGUARD AI</span><span>EXAMINER CASE DESK</span></footer>
+  </div>
+</body>
+</html>

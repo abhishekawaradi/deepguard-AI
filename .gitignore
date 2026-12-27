@@ -1,0 +1,16 @@
+database/deepguard.db
+database/.jwt_secret
+database/evidence_vault/
+.env
+.case_test_*
+project_tree.txt
+full_tree.txt
+frontend/node_modules/
+frontend/playwright-report/
+frontend/test-results/
+output/models/
+output/calibration/
+models/whisper/
+__pycache__/
+*.py[cod]
+logs/*.log

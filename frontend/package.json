@@ -1,0 +1,11 @@
+{
+  "name": "deepguard-static-frontend",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test --config=playwright.config.cjs",
+    "test:e2e:headed": "playwright test --config=playwright.config.cjs --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}

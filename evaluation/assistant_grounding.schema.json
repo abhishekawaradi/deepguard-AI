@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deepguard.local/schemas/assistant-grounding-evaluation.json",
+  "title": "DeepGuard Assistant Grounding Review Record",
+  "type": "object",
+  "required": ["question", "expected_answer", "expected_evidence_references", "acceptable_uncertainty_response", "actual_assistant_answer", "retrieved_evidence_references", "cited_evidence_references", "review_status"],
+  "properties": {
+    "question": {"type": "string", "minLength": 1},
+    "expected_answer": {"type": "string"},
+    "expected_evidence_references": {"type": "array", "items": {"type": "string"}},
+    "acceptable_uncertainty_response": {"type": "boolean"},
+    "actual_assistant_answer": {"type": "string"},
+    "retrieved_evidence_references": {"type": "array", "items": {"type": "string"}},
+    "cited_evidence_references": {"type": "array", "items": {"type": "string"}},
+    "citation_correct": {"type": ["boolean", "null"]},
+    "evidence_covered": {"type": ["boolean", "null"]},
+    "unsupported_claims_present": {"type": ["boolean", "null"]},
+    "abstention_expected": {"type": ["boolean", "null"]},
+    "abstention_observed": {"type": ["boolean", "null"]},
+    "reviewer_id": {"type": ["string", "null"]},
+    "reviewed_at": {"type": ["string", "null"], "format": "date-time"},
+    "review_status": {"enum": ["pending", "reviewed"]},
+    "review_notes": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

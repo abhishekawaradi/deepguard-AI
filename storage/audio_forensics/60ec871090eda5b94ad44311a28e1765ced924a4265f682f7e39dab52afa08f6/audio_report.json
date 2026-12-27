@@ -1,0 +1,90 @@
+{
+  "report_version": "1.0",
+  "analysis_type": "AUDIO",
+  "original_filename": "test_audio.wav",
+  "sha256": "60ec871090eda5b94ad44311a28e1765ced924a4265f682f7e39dab52afa08f6",
+  "audio": {
+    "features": {
+      "status": "AVAILABLE",
+      "sample_rate": 16000,
+      "sample_count": 80000,
+      "duration_seconds": 5.0,
+      "channels": 1,
+      "rms_mean": 0.267935,
+      "rms_std": 0.008963,
+      "zero_crossing_rate_mean": 0.027232,
+      "spectral_centroid_mean": 290.323,
+      "spectral_bandwidth_mean": 142.236,
+      "spectral_rolloff_mean": 438.047,
+      "mfcc_mean": [
+        -499.643005,
+        71.129799,
+        55.098553,
+        36.786903,
+        15.781222,
+        -4.531097,
+        -21.042219,
+        -31.703312,
+        -35.630711,
+        -33.315666,
+        -26.460104,
+        -17.486843,
+        -9.018688
+      ],
+      "mfcc_std": [
+        33.135635,
+        20.202856,
+        2.35266,
+        1.705466,
+        0.793908,
+        0.866355,
+        2.661201,
+        4.002241,
+        4.691273,
+        4.696612,
+        3.983764,
+        2.845574,
+        1.606744
+      ]
+    },
+    "visualizations": {
+      "status": "READY",
+      "waveform": "/storage/audio_forensics/60ec871090eda5b94ad44311a28e1765ced924a4265f682f7e39dab52afa08f6/waveform.png",
+      "spectrogram": "/storage/audio_forensics/60ec871090eda5b94ad44311a28e1765ced924a4265f682f7e39dab52afa08f6/spectrogram.png",
+      "mfcc": "/storage/audio_forensics/60ec871090eda5b94ad44311a28e1765ced924a4265f682f7e39dab52afa08f6/mfcc.png"
+    }
+  },
+  "ai_classification": {
+    "status": "COMPLETED",
+    "prediction": "FAKE",
+    "class_id": 1,
+    "real_probability": 0.402556,
+    "fake_probability": 0.597444,
+    "confidence": 0.597444,
+    "model": "RandomForestClassifier",
+    "feature_type": "MFCC + spectral features",
+    "feature_dimension": 90,
+    "model_scope": "Prototype ASVspoof 2021 DF subset",
+    "calibrated": false,
+    "note": "Model probabilities are classifier outputs and are not calibrated forensic certainty."
+  },
+  "forensics": {
+    "status": "COMPLETED",
+    "waveform_analysis": "COMPLETED",
+    "spectral_analysis": "COMPLETED",
+    "mfcc_analysis": "COMPLETED",
+    "acoustic_feature_extraction": "COMPLETED"
+  },
+  "evidence": [
+    "Audio successfully uploaded.",
+    "SHA-256 fingerprint generated.",
+    "Audio acoustic features extracted.",
+    "Waveform analysis completed.",
+    "Spectral analysis completed.",
+    "MFCC analysis completed.",
+    "Audio forensic analysis completed.",
+    "Waveform visualization generated.",
+    "Spectrogram visualization generated.",
+    "MFCC visualization generated."
+  ]
+}

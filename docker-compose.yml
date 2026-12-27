@@ -1,0 +1,38 @@
+services:
+  api:
+    build: .
+    env_file:
+      - .env
+    environment:
+      DEEPGUARD_DATABASE_URL: sqlite:////app/database/deepguard.db
+      DEEPGUARD_CORS_ORIGINS: http://127.0.0.1:5500,http://localhost:5500
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - deepguard_database:/app/database
+      - deepguard_evidence:/app/database/evidence_vault
+      - deepguard_storage:/app/storage
+      - deepguard_reports:/app/reports
+    mem_limit: 8g
+    cpus: 4.0
+    shm_size: 1gb
+    restart: unless-stopped
+
+  frontend:
+    image: python:3.11-slim
+    working_dir: /site
+    command: ["python", "-m", "http.server", "5500", "--bind", "0.0.0.0", "--directory", "/site"]
+    ports:
+      - "127.0.0.1:5500:5500"
+    volumes:
+      - ./frontend:/site:ro
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  deepguard_database:
+  deepguard_evidence:
+  deepguard_storage:
+  deepguard_reports:

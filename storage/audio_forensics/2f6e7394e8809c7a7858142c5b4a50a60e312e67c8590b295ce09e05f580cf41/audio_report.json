@@ -1,0 +1,90 @@
+{
+  "report_version": "1.0",
+  "analysis_type": "AUDIO",
+  "original_filename": "2f6e7394e8809c7a7858142c5b4a50a60e312e67c8590b295ce09e05f580cf41.wav",
+  "sha256": "2f6e7394e8809c7a7858142c5b4a50a60e312e67c8590b295ce09e05f580cf41",
+  "audio": {
+    "features": {
+      "status": "AVAILABLE",
+      "sample_rate": 16000,
+      "sample_count": 63488,
+      "duration_seconds": 3.968,
+      "channels": 1,
+      "rms_mean": 0.104768,
+      "rms_std": 0.09292,
+      "zero_crossing_rate_mean": 0.121238,
+      "spectral_centroid_mean": 1710.607,
+      "spectral_bandwidth_mean": 1634.88,
+      "spectral_rolloff_mean": 3368.938,
+      "mfcc_mean": [
+        -270.239716,
+        69.848122,
+        -4.356698,
+        22.245056,
+        1.289045,
+        9.50105,
+        -19.246664,
+        4.809389,
+        -18.733606,
+        -2.312643,
+        -7.371012,
+        -3.173469,
+        -7.118867
+      ],
+      "mfcc_std": [
+        171.777786,
+        64.012085,
+        34.776199,
+        19.309158,
+        17.877342,
+        14.549149,
+        18.696918,
+        12.136896,
+        16.319054,
+        9.869569,
+        8.999176,
+        7.447068,
+        9.510654
+      ]
+    },
+    "visualizations": {
+      "status": "READY",
+      "waveform": "/storage/audio_forensics/2f6e7394e8809c7a7858142c5b4a50a60e312e67c8590b295ce09e05f580cf41/waveform.png",
+      "spectrogram": "/storage/audio_forensics/2f6e7394e8809c7a7858142c5b4a50a60e312e67c8590b295ce09e05f580cf41/spectrogram.png",
+      "mfcc": "/storage/audio_forensics/2f6e7394e8809c7a7858142c5b4a50a60e312e67c8590b295ce09e05f580cf41/mfcc.png"
+    }
+  },
+  "ai_classification": {
+    "status": "COMPLETED",
+    "prediction": "REAL",
+    "class_id": 0,
+    "real_probability": 0.735167,
+    "fake_probability": 0.264833,
+    "confidence": 0.735167,
+    "model": "RandomForestClassifier",
+    "feature_type": "MFCC + spectral features",
+    "feature_dimension": 90,
+    "model_scope": "Prototype ASVspoof 2021 DF subset",
+    "calibrated": false,
+    "note": "Model probabilities are classifier outputs and are not calibrated forensic certainty."
+  },
+  "forensics": {
+    "status": "COMPLETED",
+    "waveform_analysis": "COMPLETED",
+    "spectral_analysis": "COMPLETED",
+    "mfcc_analysis": "COMPLETED",
+    "acoustic_feature_extraction": "COMPLETED"
+  },
+  "evidence": [
+    "Audio successfully uploaded.",
+    "SHA-256 fingerprint generated.",
+    "Audio acoustic features extracted.",
+    "Waveform analysis completed.",
+    "Spectral analysis completed.",
+    "MFCC analysis completed.",
+    "Audio forensic analysis completed.",
+    "Waveform visualization generated.",
+    "Spectrogram visualization generated.",
+    "MFCC visualization generated."
+  ]
+}

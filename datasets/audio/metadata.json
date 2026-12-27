@@ -1,0 +1,2002 @@
+[
+  {
+    "filename": "fake_0000.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0023",
+    "attack_id": "A14",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "fake_0001.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEF2",
+    "attack_id": "Task1-team20",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0002.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TGF1",
+    "attack_id": "Task2-team12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0003.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0043",
+    "attack_id": "A09",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0004.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0021",
+    "attack_id": "A12",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0005.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0006.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0025",
+    "attack_id": "A10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0007.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team29",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0008.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "SPO-B01",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0009.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "HUB-N06",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0010.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team09",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0011.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "SPO-N10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0012.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0032",
+    "attack_id": "A10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0000.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0013.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0036",
+    "attack_id": "A17",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0001.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0048",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0014.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team11",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0015.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0046",
+    "attack_id": "A18",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0002.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TEM2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0016.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "HUB-N12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0017.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TGF1",
+    "attack_id": "Task2-team16",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0018.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "SPO-N11",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0019.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team18",
+    "vocoder": "unknown",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0020.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0026",
+    "attack_id": "A09",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0021.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0008",
+    "attack_id": "A10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0022.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0028",
+    "attack_id": "A08",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0023.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEF1",
+    "attack_id": "Task1-team33",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0024.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-D04",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0025.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMM1",
+    "attack_id": "Task2-team24",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0026.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TGM1",
+    "attack_id": "Task2-team07",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0027.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0046",
+    "attack_id": "A09",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0028.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "HUB-D04",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0029.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team02",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0030.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0018",
+    "attack_id": "A17",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0031.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "HUB-N11",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0032.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0034",
+    "attack_id": "A11",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "fake_0033.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "SPO-N03",
+    "vocoder": "unknown",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0034.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team20",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0035.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-N10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0036.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team09",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0037.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-N18",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0038.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team19",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0039.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0040.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0023",
+    "attack_id": "A19",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "fake_0041.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0040",
+    "attack_id": "A16",
+    "vocoder": "waveform_concatenation",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0042.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team23",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0043.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-N10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0044.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N18",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0045.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "SPO-N06",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0046.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "HUB-N10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0047.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0014",
+    "attack_id": "A11",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0048.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEF2",
+    "attack_id": "Task1-team27",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0049.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team11",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0050.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0008",
+    "attack_id": "A17",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0051.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N13",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0052.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0053.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-D02",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0054.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TFF1",
+    "attack_id": "Task2-team12",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0055.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0008",
+    "attack_id": "A13",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0056.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-D03",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0057.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team13",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0003.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0004",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "fake_0058.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-N20",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0059.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0044",
+    "attack_id": "A18",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0060.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEF2",
+    "attack_id": "Task1-team07",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0061.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-D04",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0062.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N05",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0063.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0021",
+    "attack_id": "A19",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "fake_0064.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-N16",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0065.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-N08",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0066.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team01",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0067.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0018",
+    "attack_id": "A07",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0068.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0044",
+    "attack_id": "A17",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0069.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team16",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0070.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-N07",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0071.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team27",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0072.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team22",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0073.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team21",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0074.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TFF1",
+    "attack_id": "Task2-team29",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0075.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0013",
+    "attack_id": "A18",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0076.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team27",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0077.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "HUB-N15",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0078.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEF2",
+    "attack_id": "Task1-team09",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0079.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TGF1",
+    "attack_id": "Task2-team19",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0080.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TFM1",
+    "attack_id": "Task2-team20",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0081.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team11",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0082.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TFF1",
+    "attack_id": "Task2-team31",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0083.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N06",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0084.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "SPO-N03",
+    "vocoder": "unknown",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0085.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0011",
+    "attack_id": "A13",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "fake_0086.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TF1",
+    "attack_id": "HUB-N17",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0087.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "VCC2TM2",
+    "attack_id": "HUB-D04",
+    "vocoder": "traditional_vocoder",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0088.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0040",
+    "attack_id": "A10",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "fake_0089.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team19",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0090.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team02",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0091.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0042",
+    "attack_id": "A18",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "fake_0092.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0017",
+    "attack_id": "A13",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0093.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TFF1",
+    "attack_id": "Task2-team24",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0094.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0014",
+    "attack_id": "A17",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0095.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team25",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0096.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM2",
+    "attack_id": "Task1-team21",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0097.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TEM1",
+    "attack_id": "Task1-team29",
+    "vocoder": "neural_vocoder_autoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0098.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "TMF1",
+    "attack_id": "Task2-team05",
+    "vocoder": "neural_vocoder_nonautoregressive",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "fake_0099.wav",
+    "class": "fake",
+    "label": 1,
+    "speaker_id": "LA_0023",
+    "attack_id": "A19",
+    "vocoder": "traditional_vocoder",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0004.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0044",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0005.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TFM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0006.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SF3",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0007.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0008.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0011",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0009.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0019",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0010.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0036",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0011.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TEM2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0012.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0026",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0013.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TEM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0014.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0041",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0015.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0016.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0033",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0017.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0001",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0018.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0041",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0019.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TMM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0020.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0043",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0021.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0018",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0022.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TEM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0023.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0016",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0024.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0024",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0025.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TFM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0026.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0005",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0027.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TGF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0028.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0026",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0029.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TFF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0030.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0043",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0031.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0007",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0032.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0067",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0033.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0036",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0034.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TMM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0035.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0010",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0036.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0037.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0013",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0038.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0036",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0039.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SF2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0040.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0045",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0041.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0042.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2TM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0043.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0034",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0044.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0063",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0045.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0024",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0046.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0005",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0047.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TFF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0048.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0022",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0049.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TFF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0050.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TEF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0051.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0015",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0052.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0005",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0053.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0047",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0054.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0034",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0055.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0013",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0056.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0031",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0057.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0005",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0058.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0024",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0059.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0058",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0060.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "SEF2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0061.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0034",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0062.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0032",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0063.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0031",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0064.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0065.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0036",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0066.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0014",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0067.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0028",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0068.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0016",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0069.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0014",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0070.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0026",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0071.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0014",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0072.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0044",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0073.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0040",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0074.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0005",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0075.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0044",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0076.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0021",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0077.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0031",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0078.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TGF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0079.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0044",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0080.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0042",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0081.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM3",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0082.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0040",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0083.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0001",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0084.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0085.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "TMF1",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2020",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0086.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0058",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0087.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0018",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0088.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0046",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0089.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0009",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0090.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0091.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SF3",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0092.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0045",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0093.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SM4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0094.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0022",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0095.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0040",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0096.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0047",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "progress"
+  },
+  {
+    "filename": "real_0097.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "LA_0030",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "asvspoof",
+    "subset": "hidden"
+  },
+  {
+    "filename": "real_0098.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2TF2",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  },
+  {
+    "filename": "real_0099.wav",
+    "class": "real",
+    "label": 0,
+    "speaker_id": "VCC2SF4",
+    "attack_id": "-",
+    "vocoder": "bonafide",
+    "source": "vcc2018",
+    "subset": "eval"
+  }
+]

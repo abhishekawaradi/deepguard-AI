@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DeepGuard AI Extension</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="mark">DG</span>
+    <div>
+      <strong>DEEPGUARD AI</strong>
+      <small>AUTONOMOUS TRIAGE</small>
+    </div>
+  </header>
+
+  <section id="authSection">
+    <label for="apiUrl">API URL</label>
+    <input id="apiUrl" type="url" value="http://127.0.0.1:8000">
+    <label for="username">Username</label>
+    <input id="username" type="text" placeholder="Examiner username">
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn" type="button">Sign in</button>
+  </section>
+
+  <section id="triageSection" hidden>
+    <p id="sessionLabel" class="muted"></p>
+    <label for="workspaceUrl">DeepGuard workspace</label>
+    <input id="workspaceUrl" type="url" value="http://127.0.0.1:5500">
+    <div class="row"><button id="openLiveShieldBtn" type="button">Open LiveShield</button></div>
+    <p class="muted">Choose a call tab through the browser’s sharing prompt inside LiveShield. This extension does not bypass call encryption or capture protected content.</p>
+    <label for="targetUrl">URL to triage</label>
+    <input id="targetUrl" type="url" placeholder="https://example.com">
+    <label for="targetText">Suspicious page text (optional)</label>
+    <textarea id="targetText" rows="3" placeholder="Paste suspicious message or snippet"></textarea>
+    <div class="row">
+      <button id="scanTabBtn" type="button">Triage Current Tab</button>
+      <button id="logoutBtn" type="button" class="quiet">Sign out</button>
+    </div>
+  </section>
+
+  <pre id="resultBox">Ready.</pre>
+  <script src="popup.js"></script>
+</body>
+</html>
